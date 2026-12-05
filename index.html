@@ -11,7 +11,7 @@
   --line:#D4688A; --line-soft:rgba(255,255,255,0.28); --line-faint:rgba(255,255,255,0.08);
   --paper:#FBF0F3; --paper2:#F2DCE3; --ink:#2D1822;
   --white:#FFFFFF; --muted:#FBE9EF; --muted2:#F6DCE4;
-  --gold:#C98A3A; --gold-soft:rgba(201,138,58,0.18);
+  --gold:#D4688A; --gold-soft:rgba(212,104,138,0.18);
   --warn:#E08A6B; --good:#6FCF97; --maroon:#8E2B3C;
   --sans:'IBM Plex Sans',-apple-system,sans-serif;
   --disp:'Space Grotesk',var(--sans);
@@ -98,7 +98,7 @@ a{color:var(--line);}
 .card ul,.card ol{margin:4px 0 10px;}
 .tw td ul{margin:0;padding-left:18px;line-height:1.6;}
 .tw td{vertical-align:top;}
-.callout{background:var(--gold-soft);border:1px solid var(--gold);border-radius:6px;padding:10px 14px;font-size:13.5px;margin:12px 0;color:#463618;}
+.callout{background:var(--gold-soft);border:1px solid var(--gold);border-radius:6px;padding:10px 14px;font-size:13.5px;margin:12px 0;color:#401E29;}
 .pu{display:grid;gap:8px;margin:10px 0;}
 .pu-item{border-left:3px solid var(--gold);background:#FAEEF2;border-radius:4px;padding:9px 13px;}
 .pu-item b{display:block;font-size:14px;color:var(--ink);margin-bottom:2px;}
@@ -122,7 +122,7 @@ th{background:var(--paper2);font-family:var(--mono);font-size:11px;text-transfor
 .opt.correct{background:rgba(111,207,151,.35);border-color:var(--good);}
 .opt.wrong{background:#F4B7A3;border:2px solid #C9482A;padding:9px 11px;}
 .opt:disabled{cursor:default;}
-.explain{display:none;background:#fff9ea;border-left:3px solid var(--gold);padding:10px 12px;border-radius:4px;font-size:13px;margin-top:8px;color:#463618;}
+.explain{display:none;background:#FCEDF2;border-left:3px solid var(--gold);padding:10px 12px;border-radius:4px;font-size:13px;margin-top:8px;color:#401E29;}
 .explain.show{display:block;}
 .quizbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;}
 .score{font-family:var(--mono);font-size:13px;color:var(--gold);}
@@ -145,7 +145,7 @@ th{background:var(--paper2);font-family:var(--mono);font-size:11px;text-transfor
 .chip.picked{background:var(--gold);border-color:var(--gold);color:#241a06;}
 .quote{border-left:3px solid var(--line);background:#FAECF1;padding:10px 14px;border-radius:4px;font-size:13.5px;margin:10px 0;color:#3A2430;font-style:italic;}
 
-.kuis-note{background:var(--gold-soft);border:1px solid var(--gold);border-radius:6px;padding:10px 14px;font-size:13.5px;line-height:1.55;margin:4px 0 16px;color:#F3E3C6;}
+.kuis-note{background:var(--gold-soft);border:1px solid var(--gold);border-radius:6px;padding:10px 14px;font-size:13.5px;line-height:1.55;margin:4px 0 16px;color:#EDCCD7;}
 .kuis-note b{color:var(--gold);}
 .card{overflow-x:auto;}
 .tabs{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
@@ -161,7 +161,7 @@ th{background:var(--paper2);font-family:var(--mono);font-size:11px;text-transfor
   .card th:first-child,.card td:first-child{overflow-wrap:normal;word-break:normal;min-width:70px;}
   .card th{font-size:10px;}
 }
-.badge{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;background:var(--gold-soft);color:#7a5418;border:1px solid var(--gold);border-radius:20px;padding:2px 8px;vertical-align:middle;margin-left:6px;font-weight:500;}
+.badge{font-family:var(--mono);font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;background:var(--gold-soft);color:#6E243D;border:1px solid var(--gold);border-radius:20px;padding:2px 8px;vertical-align:middle;margin-left:6px;font-weight:500;}
 .tw{overflow-x:auto;}
 .formula{font-family:var(--mono);font-size:12.5px;background:#F7E6EC;border:1px solid #E6C6D1;border-radius:6px;padding:9px 13px;margin:9px 0;color:#3A2430;line-height:1.7;}
 table.calc td:not(:first-child),table.calc th:not(:first-child){text-align:right;}
@@ -197,7 +197,7 @@ table tr.tot td{font-weight:700;background:#F2DAE3;}
 .vr{border-top:4px solid var(--gold)}
 .vh{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px}
 .vl .vh{color:#9A4560}
-.vr .vh{color:#9a6420}
+.vr .vh{color:#8B2F4E}
 .vsb{align-self:center;font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted2)}
 .vs p{font-size:13.5px;line-height:1.6;margin:0}
 .def>.callout{margin:10px 0 0}
@@ -220,17 +220,17 @@ table tr.tot td{font-weight:700;background:#F2DAE3;}
 .pq-h{display:flex;align-items:center;gap:14px;padding:14px 20px;background:#7A394D;color:#fff;flex-wrap:wrap}
 .pq-emo{flex:none;width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;font-size:26px}
 .pq-ht{flex:1;min-width:180px}
-.pq-n{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:#f3c77e;font-weight:600}
+.pq-n{font-family:var(--mono);font-size:13px;letter-spacing:.06em;color:#E48DAA;font-weight:600}
 .pq-t{font-family:var(--disp);font-size:18px;font-weight:600;margin-top:2px;color:#fff}
 .pq-chip{font-family:var(--mono);font-size:11px;background:rgba(255,255,255,.12);color:#FDEFF3;border:1px solid rgba(255,255,255,.25);border-radius:4px;padding:4px 10px}
-.pq-why{padding:9px 20px;background:var(--gold-soft);border-bottom:1px solid #e3d3a8;font-size:13px;color:#5a4115}
+.pq-why{padding:9px 20px;background:var(--gold-soft);border-bottom:1px solid #DCAFBE;font-size:13px;color:#511E2F}
 .pq-why b{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}
 .pq-lbl{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:600;margin-bottom:8px}
 .pq-soal{margin:16px 18px 6px;background:#F8E7ED;border:1px solid #EBC9D5;border-left:5px solid var(--line);border-radius:10px;padding:14px 16px}
 .pq-soal .pq-lbl{color:#9A4560}
 .pq-soal p{font-size:14px}
 .pq-ans{padding:10px 18px 4px}
-.pq-ans .pq-lbl{color:#9a6420;margin:8px 0}
+.pq-ans .pq-lbl{color:#8B2F4E;margin:8px 0}
 .pq-step{display:flex;gap:12px;margin-bottom:10px;background:#FDF5F7;border:1px solid #EBCFD8;border-radius:10px;padding:12px 14px}
 .pq-step .no{flex:none;width:26px;height:26px;border-radius:50%;background:#7A394D;color:#fff;font-family:var(--mono);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
 .pq-step .bd{flex:1;min-width:0;font-size:14px;line-height:1.65}
@@ -239,18 +239,18 @@ table tr.tot td{font-weight:700;background:#F2DAE3;}
 .pq-step .bd ul{margin:4px 0;padding-left:18px}
 .pq-final{margin:6px 18px 16px;background:#eef6f1;border:1px solid #b9d9c5;border-left:5px solid #3e8e63;border-radius:10px;padding:13px 16px;font-size:14.5px;line-height:1.6;color:#17402a}
 .pq-final .pq-lbl{color:#1f7a47;margin-bottom:4px}
-.pq-note{margin:0 18px 16px;font-size:12.5px;color:#6b5a30;background:#fff7e0;border:1px dashed var(--gold);border-radius:8px;padding:8px 12px;line-height:1.55}
-.pq-note b{color:#8a5a14}
+.pq-note{margin:0 18px 16px;font-size:12.5px;color:#643746;background:#FBE4EC;border:1px dashed var(--gold);border-radius:8px;padding:8px 12px;line-height:1.55}
+.pq-note b{color:#7B2340}
 .pq .tw{margin:8px 0}
 .pq .formula{margin:6px 0}
 .pr-intro{background:#8C4559;border:1px solid var(--line-soft);border-radius:12px;padding:14px 18px;margin-bottom:18px;color:var(--white);font-size:13.5px;line-height:1.6}
-.pr-intro b{color:#f3c77e}
+.pr-intro b{color:#E48DAA}
 
 /* aksen terang di atas latar pink */
-.brand .kicker,.navgroup-label{color:#FFE3A8}
-.navtoggle span{background:#FFE3A8}
-.topic-head .kicker,.comingsoon .big,.prbox .big,.kuis-note b{color:#FFE3A8}
-.tab.active{color:#FFE3A8;border-color:#FFE3A8}
+.brand .kicker,.navgroup-label{color:#F4B3C9}
+.navtoggle span{background:#F4B3C9}
+.topic-head .kicker,.comingsoon .big,.prbox .big,.kuis-note b{color:#F4B3C9}
+.tab.active{color:#F4B3C9;border-color:#F4B3C9}
 .navitem.ready .tag{color:#D4F7E1}
 .vsb{color:#8C4559}
 html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:normal}.tw{-webkit-overflow-scrolling:touch}.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 5px;text-align:center;line-height:1.3}.fr>span:first-child{border-bottom:1.5px solid currentColor;padding:0 5px 2px}.fr>span:last-child{padding:2px 5px 0}.formula{overflow-x:auto}
@@ -259,11 +259,11 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .ans{margin:6px 0 2px}
 .ans-grid{display:grid;grid-template-columns:76px 1fr 1fr;gap:8px;align-items:stretch}
 .ans-corner{font-family:var(--mono);font-size:10px;color:#9A5468;line-height:1.4;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding-bottom:6px}
-.ans-hint{display:inline-block;background:#FFF3DA;border:1.5px solid var(--gold);color:#7A394D;font:700 12px var(--mono);padding:6px 14px;border-radius:20px;margin:16px 0 0;box-shadow:0 0 0 3px var(--gold-soft)}
+.ans-hint{display:inline-block;background:#FADFE8;border:1.5px solid var(--gold);color:#7A394D;font:700 12px var(--mono);padding:6px 14px;border-radius:20px;margin:16px 0 0;box-shadow:0 0 0 3px var(--gold-soft)}
 .ans-ax{font-family:var(--mono);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:#7A394D;text-align:center;padding:6px 4px;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
 .ans-ax.side{font-size:10.5px;flex-direction:column;gap:4px}
 .nw{font-family:var(--mono);font-size:9px;font-weight:700;letter-spacing:.08em;background:var(--gold);color:#241a06;border-radius:20px;padding:2px 7px;display:inline-block;animation:ansPulse 1.8s ease-in-out infinite}
-@keyframes ansPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(201,138,58,.55)}50%{transform:scale(1.1);box-shadow:0 0 0 6px rgba(201,138,58,0)}}
+@keyframes ansPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(212,104,138,.55)}50%{transform:scale(1.1);box-shadow:0 0 0 6px rgba(212,104,138,0)}}
 .ans-cell{appearance:none;-webkit-appearance:none;text-align:center;background:#fff;border:2px solid #E6C6D1;border-radius:12px;padding:12px 8px 12px;cursor:pointer;font-family:var(--sans);color:var(--ink);display:flex;flex-direction:column;gap:10px;align-items:center;transition:transform .15s,border-color .15s,box-shadow .15s}
 .ans-cell:hover{transform:translateY(-2px);border-color:var(--gold)}
 .ans-cell.on{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
@@ -271,7 +271,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .ans-pair{display:flex;align-items:center;gap:7px;justify-content:center}
 .ans-plus{font-family:var(--mono);color:#9A5468;font-weight:700}
 .ans-tile{position:relative;width:64px;padding:9px 2px 6px;border-radius:10px;background:var(--paper2);border:1.5px solid #E3C3CE;display:flex;flex-direction:column;align-items:center;gap:2px}
-.ans-tile.nu{background:#FFF3DA;border:1.5px dashed var(--gold)}
+.ans-tile.nu{background:#FADFE8;border:1.5px dashed var(--gold)}
 .ans-tile .ic{font-size:27px;line-height:1.1;display:block}
 .ans-tile .tl{font-family:var(--mono);font-size:9px;color:#6b4a56;text-align:center;line-height:1.2;display:block}
 .ans-tile .nw{position:absolute;top:-9px;right:-7px}
@@ -320,7 +320,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .atk-no{position:absolute;top:7px;left:9px;font-family:var(--mono);font-size:10px;color:#9A5468}
 .atk-ic{display:block;line-height:0;margin-bottom:2px}.atk-ic .ico{animation:ansBob 2.8s ease-in-out infinite}.atk-card:nth-child(2n) .atk-ic .ico{animation-delay:.6s}.atk-card:nth-child(3n) .atk-ic .ico{animation-delay:1.2s}.atk-n{font-family:var(--disp);font-weight:600;font-size:13px;line-height:1.25}
 .atk-h{font-family:var(--mono);font-size:9px;color:#9A5468}
-.atk-b{transform:rotateY(180deg);background:#FFF3DA;border-color:var(--gold);text-align:left;font-size:11.5px;line-height:1.45;overflow:auto;justify-content:flex-start}
+.atk-b{transform:rotateY(180deg);background:#FADFE8;border-color:var(--gold);text-align:left;font-size:11.5px;line-height:1.45;overflow:auto;justify-content:flex-start}
 .atk-b b{font-family:var(--disp);font-size:12.5px}.atk-b em{font-style:normal;color:#6b4a56}
 .atk-tgt{border:2px dashed var(--gold);border-radius:12px;padding:10px 12px;background:#FDF5F7;font-size:11.5px;line-height:1.4;height:214px;overflow:auto;min-width:0}
 .atk-th{display:flex;align-items:center;gap:6px;font-family:var(--disp);font-size:12.5px}
@@ -331,7 +331,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .sc-tgt{position:absolute;left:86%;top:43px;line-height:0;transition:filter .3s}
 .sc-wall{position:absolute;left:52%;top:8px;bottom:8px;width:56px;display:flex;flex-direction:column;gap:4px}
 .w-top,.w-bot{flex:1;background:#7A394D;color:#fff;border-radius:6px;font:9px var(--mono);display:flex;align-items:center;justify-content:center}
-.w-gap{flex:.8;border:2px dashed var(--gold);border-radius:6px;font:9px var(--mono);display:flex;align-items:center;justify-content:center;color:#8a5a1d;background:#FFF3DA}
+.w-gap{flex:.8;border:2px dashed var(--gold);border-radius:6px;font:9px var(--mono);display:flex;align-items:center;justify-content:center;color:#7C2B46;background:#FADFE8}
 .sc-wall.shield{justify-content:center;align-items:center}.sh{line-height:0;transition:opacity .4s,filter .4s}
 .sc[data-st="strong"] .sc-actor,.sc[data-st="cred"] .sc-actor{animation:scBounce 1.6s ease both}
 .sc[data-st="weak"] .sc-actor,.sc[data-st="bluff"] .sc-actor{animation:scPass 1.6s ease both}
@@ -345,20 +345,20 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .sc-btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .sc-btn,.vc-btn,.tc-pre button{appearance:none;-webkit-appearance:none;border:1.5px solid #E6C6D1;background:#fff;color:var(--ink);font:12px var(--sans);padding:7px 11px;border-radius:20px;cursor:pointer;transition:border-color .15s,background .15s}
 .sc-btn:hover,.vc-btn:hover,.tc-pre button:hover{border-color:var(--gold)}
-.sc-btn.on,.vc-btn.on{background:#FFF3DA;border-color:var(--gold);font-weight:600}
+.sc-btn.on,.vc-btn.on{background:#FADFE8;border-color:var(--gold);font-weight:600}
 .pl{display:inline-block;font:700 10px var(--mono);letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:20px;margin-right:4px;vertical-align:1px}.pl.ok{background:#CDEBD8;color:#24704a}.pl.bad{background:#F9D4CB;color:#9a3b2a}
 .sc-res{margin-top:8px;font-size:13px;line-height:1.55;color:#4b3340;background:#FDF5F7;border-left:4px solid var(--gold);border-radius:8px;padding:9px 12px}
 .lay{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
 .lay-c{border:1.5px solid #E6C6D1;border-radius:10px;background:#fff;padding:10px 12px;font-size:12px;line-height:1.45}
-.lay-c.l2{border-color:var(--gold);background:#FFF9EC}.lay-c b{font-family:var(--disp);font-size:12.5px}
+.lay-c.l2{border-color:var(--gold);background:#FDEEF3}.lay-c b{font-family:var(--disp);font-size:12.5px}
 .lay-c ul{margin:6px 0 0;padding-left:16px}.lay-c li{margin-bottom:3px}
 .vc-grp{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:8px}
 .vc-grp>span{font:10.5px var(--mono);color:#9A5468;width:52px;text-transform:uppercase}
 .vc-body{margin-top:6px}
 .vc-row,.vc-top{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .vc-box{border-radius:10px;border:2px dashed #D9B8C4;background:#FBF3F6;padding:8px 2px;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;min-width:0;transition:all .3s}
-.vc-box.own{border:2px solid var(--gold);background:#FFF3DA}
-.vc-box.half{border:2px solid var(--gold);background:repeating-linear-gradient(45deg,#FFF3DA 0 6px,#fff 6px 12px)}
+.vc-box.own{border:2px solid var(--gold);background:#FADFE8}
+.vc-box.half{border:2px solid var(--gold);background:repeating-linear-gradient(45deg,#FADFE8 0 6px,#fff 6px 12px)}
 .vc-box.focal{box-shadow:0 0 0 3px var(--gold-soft)}
 .vc-box.big{animation:vcBig .7s ease both}
 @keyframes vcBig{from{transform:scale(1)}to{transform:scale(1.08)}}
@@ -382,8 +382,8 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .tc-pivot{position:absolute;left:50%;top:50px;margin-left:-14px;border-left:14px solid transparent;border-right:14px solid transparent;border-bottom:40px solid #B07A8A;transform:translateY(0)}
 .tc-ctl{display:flex;flex-direction:column;gap:10px;margin-top:6px}
 .tc-ctl label{font-size:12.5px;line-height:1.4;display:block}.tc-ctl label>b{float:right;font-family:var(--mono)}
-.tc-ctl input[type=range]{width:100%;accent-color:#C98A3A;margin-top:4px}
-.tc-ck{display:flex;align-items:center;gap:8px}.tc-ck input{accent-color:#C98A3A}
+.tc-ctl input[type=range]{width:100%;accent-color:#D4688A;margin-top:4px}
+.tc-ck{display:flex;align-items:center;gap:8px}.tc-ck input{accent-color:#D4688A}
 .tc-pre{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:10px}.tc-pre span{font:10.5px var(--mono);color:#9A5468}
 .tc-v{margin-top:10px;background:#FDF5F7;border:1px solid #EBCFD8;border-left:5px solid var(--gold);border-radius:10px;padding:10px 14px;transition:border-color .3s}
 .tc-v b{font:600 15px var(--disp)}.tc-v p{margin:4px 0 0;font-size:13px;line-height:1.55}
@@ -394,7 +394,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 /* Uppsala, FM, aksi ikon */
 .upp-st{position:relative;height:196px;display:flex;align-items:flex-end;gap:5px;border-bottom:3px solid #E6C6D1}
 .upp-step{appearance:none;-webkit-appearance:none;flex:1;min-width:0;border:2px solid #E6C6D1;border-bottom:0;border-radius:10px 10px 0 0;background:#FBF3F6;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:2px;padding:5px 2px 0;font-family:var(--sans);overflow:hidden;transition:background .3s,border-color .3s}
-.upp-step.past{background:#FFF3DA;border-color:var(--gold)}.upp-step.cur{background:#FFE3A8}
+.upp-step.past{background:#FADFE8;border-color:var(--gold)}.upp-step.cur{background:#F4B3C9}
 .upp-ic{line-height:0}.upp-n{font:600 10px var(--disp);line-height:1.2;text-align:center}
 .upp-m{position:absolute;z-index:3;width:40px;margin-left:-20px;line-height:0;transition:left .55s ease,bottom .55s cubic-bezier(.3,1.7,.5,1);pointer-events:none}
 .upp-m.hop .ico{animation:uppHop .6s ease}
@@ -403,7 +403,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .upp-me{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:8px;align-items:center;font-size:11.5px;line-height:1.3}
 .upp-tr{display:block;height:9px;background:#F0DDE4;border-radius:6px;overflow:hidden}.upp-tr i{display:block;height:100%;border-radius:6px;transition:width .5s ease}
 .fm-svg{display:block;width:100%;height:auto;background:#FDF5F7;border:1px solid #EBCFD8;border-radius:10px}
-.fm-rng{width:100%;accent-color:#C98A3A;margin-top:8px}
+.fm-rng{width:100%;accent-color:#D4688A;margin-top:8px}
 .fm-v{display:flex;gap:10px;align-items:center}.fm-v p{margin:3px 0 0}.fm-vi{line-height:0;flex:none}
 .atk-bh{display:flex;align-items:flex-start;justify-content:space-between;gap:4px}.atk-bh b{line-height:1.25}
 .atk-act{flex:none;width:46px;height:42px;overflow:hidden;display:flex;align-items:center;justify-content:center;line-height:0}
@@ -416,11 +416,11 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .mtc-hint{font-size:12.5px;margin:0 0 8px;color:#6B3A4A}
 .mtc-pool{display:flex;flex-direction:column;gap:7px;margin-bottom:12px}
 .mtc-card{appearance:none;-webkit-appearance:none;text-align:left;background:#fff;border:2px solid #E6C6D1;border-radius:10px;padding:9px 11px;font-family:var(--sans);font-size:13px;line-height:1.4;color:var(--ink);cursor:pointer;transition:border-color .15s,transform .15s}
-.mtc-card:hover{border-color:var(--gold)}.mtc-card.sel{border-color:var(--gold);background:#FFF4E0;transform:translateX(4px)}
+.mtc-card:hover{border-color:var(--gold)}.mtc-card.sel{border-color:var(--gold);background:#FBE4EC;transform:translateX(4px)}
 .mtc-card.no{background:#FCE4E4;border-color:#D9707A;animation:alqShake .35s}
 .mtc-bk{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .mtc-b{appearance:none;-webkit-appearance:none;text-align:left;background:#F6E6EB;border:2px dashed #D9AEBB;border-radius:10px;padding:8px;min-height:92px;font-family:var(--sans);color:var(--ink);cursor:pointer}
-.mtc-b.ready:hover{border-color:var(--gold);background:#FFF4E0}
+.mtc-b.ready:hover{border-color:var(--gold);background:#FBE4EC}
 .mtc-b b{display:block;font-family:var(--disp);font-size:13px}.mtc-b small{display:block;font-size:11px;color:#8A4D60;margin-bottom:6px}
 .mtc-b i{display:block;font-style:normal;background:#E4F5E8;border:1px solid #5BAE74;border-radius:7px;padding:5px 7px;font-size:11.5px;line-height:1.35;margin-top:5px}
 .mtc-res{text-align:center;padding:10px 4px}.mtc-res .big{font-family:var(--disp);font-size:28px;font-weight:700}
@@ -450,13 +450,13 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .alx-grid .atk-card,.alx-grid .atk-pnl{height:350px}
 .alx-grid .atk-b{overflow:auto;font-size:11.5px}
 .alx-k{position:absolute;top:7px;right:9px;font-family:var(--mono);font-size:9px;padding:2px 7px;border-radius:20px;border:1px solid}
-.alx-k.o{background:#FFF3DA;border-color:#C98A3A;color:#8a5a14}.alx-k.e{background:#E9F1FB;border-color:#8FB0DA;color:#34609a}
+.alx-k.o{background:#FADFE8;border-color:#D4688A;color:#7B2340}.alx-k.e{background:#E9F1FB;border-color:#8FB0DA;color:#34609a}
 .alx-d{display:block;margin:2px 0}.alx-b li b{font-family:inherit;font-size:inherit}
 .alx-b ul{margin:4px 0 6px;padding-left:15px;list-style:disc}.alx-b li{font-size:11.2px;line-height:1.4;margin:0 0 3px;padding:0}
-.alx-tg{display:block;margin-top:auto;background:#fff;border:1px dashed #C98A3A;border-radius:8px;padding:5px 8px;font-size:11px;line-height:1.35}
+.alx-tg{display:block;margin-top:auto;background:#fff;border:1px dashed #D4688A;border-radius:8px;padding:5px 8px;font-size:11px;line-height:1.35}
 .alx-tg i{font-style:normal;font-family:var(--mono);font-size:9.5px;color:#9A5468;display:block}
 .alx-pnl .grp{margin:0 0 8px;padding:7px 9px;border-radius:8px;font-size:11.5px;line-height:1.4}
-.alx-pnl .grp.o{background:#FFF3DA}.alx-pnl .grp.e{background:#E9F1FB}
+.alx-pnl .grp.o{background:#FADFE8}.alx-pnl .grp.e{background:#E9F1FB}
 .alx-pnl .grp b{display:block;font-family:var(--disp);font-size:12.5px;margin-bottom:2px}
 .atk-card.flip .act-mail .ico{transform-origin:50% 50%;animation:aSwing 1.1s ease-in-out infinite alternate}
 .atk-card.flip .act-wagon .ico{animation:aDash 1.7s ease-in-out infinite}
@@ -473,7 +473,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .atk-card.flip .act-flag .ico{animation:aPlant 2.2s ease-in-out infinite}
 @keyframes aSwing{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
 @keyframes aHop{0%{transform:translate(-7px,2px) scale(1.06,.9)}50%{transform:translate(0,-7px) scale(.94,1.08)}100%{transform:translate(7px,2px) scale(1.06,.9)}}
-@keyframes aGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(255,200,60,0));transform:scale(1)}50%{filter:drop-shadow(0 0 6px rgba(255,190,50,.95));transform:scale(1.1)}}
+@keyframes aGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(231,84,133,0));transform:scale(1)}50%{filter:drop-shadow(0 0 6px rgba(229,76,127,.95));transform:scale(1.1)}}
 @keyframes aBurst{0%,100%{transform:scale(.8) rotate(0)}50%{transform:scale(1.08) rotate(16deg)}}
 @keyframes aWrite{0%,100%{transform:translate(0,0) rotate(0)}25%{transform:translate(-4px,-2px) rotate(-5deg)}50%{transform:translate(1px,-1px) rotate(4deg)}75%{transform:translate(-5px,0) rotate(-4deg)}}
 @keyframes aDash{0%{transform:translateX(-14px);opacity:0}15%{opacity:1}55%{transform:translateX(6px);opacity:1}72%{transform:translateX(20px);opacity:0}100%{transform:translateX(20px);opacity:0}}
@@ -483,7 +483,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 /* Sesi 6 visual */
 .intl-grid{display:grid;grid-template-columns:76px 1fr 1fr;gap:8px;align-items:stretch}
 .intl-cell{appearance:none;-webkit-appearance:none;text-align:center;background:#fff;border:2px solid #E6C6D1;border-radius:12px;padding:12px 6px;cursor:pointer;color:var(--ink);display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;transition:transform .15s,border-color .15s,box-shadow .15s;min-width:0}
-.intl-cell:hover{transform:translateY(-2px);border-color:var(--gold)}.intl-cell.on{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft);background:#FFF9EC}
+.intl-cell:hover{transform:translateY(-2px);border-color:var(--gold)}.intl-cell.on{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft);background:#FDEEF3}
 .intl-ic{line-height:0}.intl-cell.on .intl-ic .ico{animation:ansBob 2s ease-in-out infinite}
 .intl-detail{margin-top:14px}.intl-net{display:block;width:100%;max-width:420px;height:auto;margin:6px auto 10px;background:#fff;border:1px solid #EBCFD8;border-radius:10px}
 .nf{stroke-dasharray:5 5;animation:nflow .9s linear infinite}@keyframes nflow{to{stroke-dashoffset:-10}}
@@ -491,17 +491,17 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .em-track{position:relative;height:40px}.em-track .upp-m{bottom:0}
 .em-row{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
 .em-card{border:2px solid #E6C6D1;border-radius:10px;background:#FBF3F6;padding:8px 3px;display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;min-width:0;transition:all .3s}
-.em-card.on{border-color:var(--gold);background:#FFE3A8;box-shadow:0 0 0 3px var(--gold-soft)}
+.em-card.on{border-color:var(--gold);background:#F4B3C9;box-shadow:0 0 0 3px var(--gold-soft)}
 .em-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.em-chips span{font:11px var(--mono);background:#fff;border:1px solid #EBCFD8;border-radius:20px;padding:3px 9px;color:#6b4a56}
-.em-note{margin-top:8px;font-size:12.5px;line-height:1.55;background:#FFF3DA;border-left:4px solid var(--gold);border-radius:8px;padding:8px 10px}
+.em-note{margin-top:8px;font-size:12.5px;line-height:1.55;background:#FADFE8;border-left:4px solid var(--gold);border-radius:8px;padding:8px 10px}
 .pd-wrap{position:relative;width:100%;aspect-ratio:1/.95;min-height:300px;background:#FDF5F7;border:1px solid #EBCFD8;border-radius:12px}
 .pd-svg{position:absolute;inset:0;width:100%;height:100%}
 .pd-l{stroke:#E3C3CE;stroke-width:2;vector-effect:non-scaling-stroke;transition:stroke .25s}
-.pd-l.hot{stroke:#C98A3A;stroke-width:3;stroke-dasharray:6 5;animation:nflow .9s linear infinite}
+.pd-l.hot{stroke:#D4688A;stroke-width:3;stroke-dasharray:6 5;animation:nflow .9s linear infinite}
 .pd-l.pd-g{opacity:0;stroke-dasharray:4 4}.pd-l.pd-g.hot{opacity:1}
 .pd-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;border:2px dashed #D9B8C4;border-radius:50%;width:78px;height:78px;display:flex;align-items:center;justify-content:center;text-align:center;font:600 10px/1.25 var(--disp);color:#7A394D}
 .pd-node{appearance:none;-webkit-appearance:none;position:absolute;transform:translate(-50%,-50%);width:27%;min-width:84px;background:#fff;border:2px solid #E6C6D1;border-radius:12px;padding:6px 3px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--ink);transition:border-color .15s,box-shadow .15s,transform .15s}
-.pd-node:hover{border-color:var(--gold)}.pd-node.on{border-color:var(--gold);background:#FFF3DA;box-shadow:0 0 0 3px var(--gold-soft);transform:translate(-50%,-50%) scale(1.05)}
+.pd-node:hover{border-color:var(--gold)}.pd-node.on{border-color:var(--gold);background:#FADFE8;box-shadow:0 0 0 3px var(--gold-soft);transform:translate(-50%,-50%) scale(1.05)}
 .pd-node.ext{border-style:dashed;background:#FBF3F6}
 .pd-n{font:600 10px/1.2 var(--disp);text-align:center}
 @media(max-width:560px){.intl-grid{grid-template-columns:50px 1fr 1fr;gap:6px}.intl-pm{grid-template-columns:1fr}.em-card .vc-n{font-size:9px}.pd-node{min-width:78px;padding:5px 2px}.pd-n{font-size:9px}.pd-core{width:64px;height:64px;font-size:9px}.em-card .ico{width:28px;height:28px}}
@@ -519,7 +519,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .ff-pct .ans-bar>i{animation:none;transition:width .5s,background .3s}
 .lc-chips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 8px}
 .lc-chip{appearance:none;-webkit-appearance:none;border:1.5px solid #E6C6D1;background:#fff;color:var(--ink);font:11.5px var(--sans);padding:6px 11px;border-radius:20px;cursor:pointer;transition:background .2s,border-color .2s}
-.lc-chip.on{background:#FFE3A8;border-color:var(--gold);font-weight:700}
+.lc-chip.on{background:#F4B3C9;border-color:var(--gold);font-weight:700}
 .lc-plaza{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:8px 0}
 .lc-s{aspect-ratio:1/.62;display:flex;align-items:center;justify-content:center;border-radius:10px;border:1.5px dashed #E6C6D1;background:#FBF3F6}
 .lc-s span{line-height:0;opacity:0;transform:scale(.2);transition:opacity .35s,transform .45s cubic-bezier(.3,1.7,.5,1),filter .4s}
@@ -554,9 +554,9 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .ec-rate{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:8px 0}.ec-rate>span{font:10.5px var(--mono);color:#9A5468}
 .ec-co{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
 .ec-c{border:1.5px solid #E6C6D1;border-radius:10px;background:#fff;padding:8px 10px;font-size:12px;line-height:1.4}
-.ec-c.lead{border-color:var(--gold);background:#FFF9EC}.ec-c b.n{font:600 12.5px var(--disp)}.ec-c .p{font:700 20px var(--disp);display:block;margin:2px 0}
+.ec-c.lead{border-color:var(--gold);background:#FDEEF3}.ec-c b.n{font:600 12.5px var(--disp)}.ec-c .p{font:700 20px var(--disp);display:block;margin:2px 0}
 .ec-belt{height:12px;border-radius:6px;margin-top:6px;background:#F0DDE4;position:relative;overflow:hidden}
-.ec-belt::before{content:'';position:absolute;inset:3px 0;background:repeating-linear-gradient(90deg,#C98A3A 0 10px,transparent 10px 22px);animation:ecMove var(--dur,2s) linear infinite}
+.ec-belt::before{content:'';position:absolute;inset:3px 0;background:repeating-linear-gradient(90deg,#D4688A 0 10px,transparent 10px 22px);animation:ecMove var(--dur,2s) linear infinite}
 @keyframes ecMove{to{transform:translateX(22px)}}
 .ec-belt::before{left:-22px}
 .errc{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:8px 0}
@@ -575,7 +575,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .wc-infra .wc-b{flex-direction:row;justify-content:center;gap:8px}
 .wc-sup .wc-b{background:#FBF3F6}
 .wc-b:hover{border-color:var(--gold)}
-.wc-b.on{border-color:var(--gold);background:#FFF3DA;box-shadow:0 0 0 3px var(--gold-soft)}
+.wc-b.on{border-color:var(--gold);background:#FADFE8;box-shadow:0 0 0 3px var(--gold-soft)}
 .wc-b.cut{border:2px dashed #8E2B3C;background:#F4E1E5;opacity:.75}
 .wc-b.hit{border-color:#B3261E;background:#FDECE6;box-shadow:0 0 0 3px rgba(224,138,107,.35);animation:scShake .4s}
 .wc-n{font:600 10.5px/1.2 var(--disp)}
@@ -585,12 +585,12 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .lv-tree{background:#FDF5F7;border:1px solid #EBCFD8;border-radius:12px;padding:10px}
 .lv-b{appearance:none;-webkit-appearance:none;border:2px solid #E6C6D1;background:#fff;border-radius:10px;padding:8px 10px;cursor:pointer;color:var(--ink);font:600 12px var(--disp);text-align:center;transition:border-color .15s,background .25s}
 .lv-b:hover{border-color:var(--gold)}
-.lv-b.on{border-color:var(--gold);background:#FFF3DA;box-shadow:0 0 0 3px var(--gold-soft)}
+.lv-b.on{border-color:var(--gold);background:#FADFE8;box-shadow:0 0 0 3px var(--gold-soft)}
 .lv-top .lv-b{width:100%}
 .lv-ar{text-align:center;color:var(--gold);font-size:14px;line-height:1;margin:5px 0 0}
 .lv-sbus{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
 .lv-sbu{border:1.5px dashed #D9B8C4;border-radius:10px;padding:8px;display:flex;flex-direction:column;gap:6px}
-.lv-sbu.new{border-color:var(--gold);background:#FFF9EC}
+.lv-sbu.new{border-color:var(--gold);background:#FDEEF3}
 .lv-fs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
 .lv-fs .lv-b{padding:5px 2px;font-size:10.5px}
 .lvs{border:1.5px solid #E6C6D1;border-radius:10px;background:#fff;padding:9px 11px;margin-top:8px;font-size:13px;line-height:1.5}
@@ -617,7 +617,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .cs-nd.rel circle{stroke:#8FD0AA}
 .cs-nd:hover circle,.cs-nd.on circle{stroke:var(--gold);stroke-width:4}
 .cs-nd:focus-visible circle{stroke:#7A394D;stroke-width:4}
-.cs-core{fill:#FFF3DA;stroke:var(--gold);stroke-width:2.5}
+.cs-core{fill:#FADFE8;stroke:var(--gold);stroke-width:2.5}
 .cs-coreg .ico{animation:ansBob 2.6s ease-in-out infinite}
 .cs-ctl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
 
@@ -627,7 +627,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .sy-box small{display:block;font-size:10px;color:#9A5468}
 .sy-box b{font:700 26px var(--disp);color:#2D1822}
 .sy-box.a{background:#FDE3EA}.sy-box.b2{background:#E4EEFB}
-.sy-box.r{border-color:#B6A3AB;background:#FFF3DA;transition:border-color .3s}
+.sy-box.r{border-color:#B6A3AB;background:#FADFE8;transition:border-color .3s}
 .sy-box.r.up{animation:csPop .55s ease}
 @keyframes csPop{0%{transform:scale(1)}40%{transform:scale(1.14)}100%{transform:scale(1)}}
 .sy-op{font:700 22px var(--mono);color:#9A5468}
@@ -657,13 +657,13 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .cs-svg.cash .cs-cash.off{opacity:0}
 
 /* heartland */
-.hl-r1{fill:rgba(201,138,58,.28);stroke:var(--gold);stroke-width:2}
+.hl-r1{fill:rgba(212,104,138,.28);stroke:var(--gold);stroke-width:2}
 .hl-r2{fill:rgba(207,224,247,.5);stroke:#9db7dc;stroke-width:1.5;stroke-dasharray:5 5}
 .hl-r3{fill:rgba(240,221,228,.75);stroke:#d8b3c1;stroke-width:1.5;stroke-dasharray:3 6}
 .hl-dot{transition:transform .45s ease}
 .hl-pulse{fill:none;stroke:#7A394D;stroke-width:2;animation:csRing 1.8s ease-out infinite}
 @keyframes csRing{0%{transform:scale(.8);opacity:.7}100%{transform:scale(2.2);opacity:0}}
-.hl-sl{width:100%;accent-color:#C98A3A;margin:12px 0 0}
+.hl-sl{width:100%;accent-color:#D4688A;margin:12px 0 0}
 .hl-ends{display:flex;justify-content:space-between;font:10.5px var(--mono);color:#9A5468}
 .hl-m{display:grid;grid-template-columns:170px 1fr;gap:8px;align-items:center;margin-top:8px;font:11px var(--mono);color:#6b4a56}
 .hl-bar{height:10px;background:#F0DDE4;border-radius:6px;overflow:hidden}
@@ -705,17 +705,17 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 
 /* kartu 1: grup dan unit bisnis */
 .cp-frame{fill:rgba(255,255,255,.55);stroke:#D8B3C1;stroke-width:2;stroke-dasharray:6 6;transition:stroke .3s,fill .3s,stroke-width .3s}
-.cp-frame.on{stroke:var(--gold);stroke-width:3.5;fill:rgba(255,243,218,.55)}
+.cp-frame.on{stroke:var(--gold);stroke-width:3.5;fill:rgba(250,223,232,.55)}
 .cp-hq rect,.cp-u rect{fill:#fff;stroke:#E6C6D1;stroke-width:2;transition:stroke .25s,stroke-width .25s,fill .25s}
-.cp-hq.on rect{stroke:var(--gold);stroke-width:4;fill:#FFF3DA}
+.cp-hq.on rect{stroke:var(--gold);stroke-width:4;fill:#FADFE8}
 .cp-u{cursor:pointer;outline:none;transition:opacity .3s}
 .cp-u:hover rect{stroke:var(--gold)}
-.cp-u.on rect{stroke:var(--gold);stroke-width:4;fill:#FFF3DA}
+.cp-u.on rect{stroke:var(--gold);stroke-width:4;fill:#FADFE8}
 .cp-u.dim,.cp-lk.dim{opacity:.35}
 .cp-u:focus-visible rect{stroke:#7A394D;stroke-width:4}
 .cp-lk{fill:none;stroke:#3c9d68;stroke-width:3;stroke-dasharray:7 6;animation:csDash 1.3s linear infinite;transition:opacity .3s}
 .cp-lk.nov{stroke:#B895A3;animation:none;stroke-dasharray:2 8;stroke-linecap:round}
-.cp-up{fill:none;stroke:#C98A3A;stroke-width:3;stroke-dasharray:7 6;animation:csDash 1.3s linear infinite reverse;opacity:0;transition:opacity .3s}
+.cp-up{fill:none;stroke:#D4688A;stroke-width:3;stroke-dasharray:7 6;animation:csDash 1.3s linear infinite reverse;opacity:0;transition:opacity .3s}
 .cp-up.show{opacity:1}
 .cp-up.dim{opacity:.15}
 .cp-sm{font:11px var(--mono);fill:#6b4a56;text-anchor:middle}
@@ -732,11 +732,11 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .ad-sp.on{stroke:var(--gold)}
 .ad-pr{stroke:#3c9d68;stroke-width:3;stroke-dasharray:7 6;animation:csDash 1.2s linear infinite;transition:opacity .3s;opacity:0}
 .ad-pr.on{opacity:1}
-.ad-core{fill:#FFF3DA;stroke:var(--gold);stroke-width:3}
+.ad-core{fill:#FADFE8;stroke:var(--gold);stroke-width:3}
 /* kartu 10: kartu kilat ringkasan */
 .sk-g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:6px}
 .sk-t{border:2px solid #E6C6D1;border-radius:12px;background:#fff;padding:10px 12px;transition:border-color .2s,background .2s}
-.sk-t.open{border-color:var(--gold);background:#FFF8E8}
+.sk-t.open{border-color:var(--gold);background:#FCEBF1}
 .sk-h{appearance:none;-webkit-appearance:none;border:0;background:none;width:100%;display:flex;align-items:center;gap:10px;text-align:left;cursor:pointer;font:600 13.5px var(--disp);color:var(--ink);padding:0}
 .sk-h .ico{flex:none}
 .sk-h:focus-visible{outline:2px solid #7A394D;outline-offset:3px;border-radius:6px}
@@ -751,7 +751,7 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 /* kartu 1: perbandingan dua level strategi */
 .cmp{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin:16px 0}
 .cmp-c{border:2px solid #E6C6D1;border-radius:14px;padding:14px 16px;background:#fff}
-.cmp-c.a{border-color:var(--gold);background:#FFF8E8}
+.cmp-c.a{border-color:var(--gold);background:#FCEBF1}
 .cmp-c.b{border-color:#9db7dc;background:#F2F7FD}
 .cmp-h{display:flex;align-items:center;gap:10px}
 .cmp-h b{font:600 16px var(--disp);display:block;line-height:1.2}
@@ -788,16 +788,16 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 
 /* ===== Sesi 9: desain organisasi ===== */
 .og-b{animation:ogIn .45s ease both}
-.og-b rect{fill:#fff;stroke:#C98A3A;stroke-width:2}
-.og-b.top rect{fill:#FFE3A8}
-.og-b.dup rect{fill:#FFF0B8;stroke-dasharray:4 3}
+.og-b rect{fill:#fff;stroke:#D4688A;stroke-width:2}
+.og-b.top rect{fill:#F4B3C9}
+.og-b.dup rect{fill:#F6C1D3;stroke-dasharray:4 3}
 .og-b.out rect{fill:#E8F1FC;stroke:#7BA3D6;stroke-dasharray:5 4}
 .og-b text{font:600 12.5px var(--sans);fill:#2D1822}
 .og-l{fill:none;stroke:#B08A98;stroke-width:2;animation:ogFade .5s ease both}
 .og-l.dsh{stroke:#7BA3D6;stroke-dasharray:6 5;animation:ogFade .5s ease both,csDash 1.2s linear infinite}
 .og-l.hot{stroke:#7A394D;stroke-width:3}
 .og-n{font:11.5px var(--mono);fill:#6b4a56}
-.og-p{fill:#F0C36A;stroke:#C98A3A;stroke-width:1.5;animation:ogIn .45s ease both}
+.og-p{fill:#DF7B9C;stroke:#D4688A;stroke-width:1.5;animation:ogIn .45s ease both}
 .og-p.hot{fill:#7A394D;stroke:#7A394D}
 @keyframes ogIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @keyframes ogFade{from{opacity:0}to{opacity:1}}
@@ -807,27 +807,27 @@ html,body{overflow-x:hidden}.card td,.card th{overflow-wrap:normal;word-break:no
 .pl-c{cursor:pointer;outline:none;animation:ogIn .5s ease both}
 .pl-c rect{fill:#fff;stroke:#E6C6D1;stroke-width:2;transition:stroke .25s,fill .25s}
 .pl-c:hover rect{stroke:var(--gold)}
-.pl-c.on rect{stroke:var(--gold);stroke-width:3.5;fill:#FFF3DA}
+.pl-c.on rect{stroke:var(--gold);stroke-width:3.5;fill:#FADFE8}
 .pl-c:focus-visible rect{stroke:#7A394D;stroke-width:4}
-.pl-roof{fill:#FFE3A8;stroke:var(--gold);stroke-width:2}
+.pl-roof{fill:#F4B3C9;stroke:var(--gold);stroke-width:2}
 .pl-base{fill:#F7E4EA;stroke:#E6C6D1;stroke-width:2}
 .sd-g{transition:transform .5s ease}
 .sd-g circle{stroke:#7A394D;stroke-width:2}
 .sf-row{display:flex;align-items:stretch;gap:6px;flex-wrap:wrap;margin:8px 0}
 .sf-s{appearance:none;-webkit-appearance:none;flex:1;min-width:104px;border:2px solid #E6C6D1;border-radius:12px;background:#fff;padding:9px 8px;text-align:center;cursor:pointer;font:600 12px/1.3 var(--sans);color:var(--ink);transition:border-color .2s,background .2s}
 .sf-s:hover{border-color:var(--gold)}
-.sf-s.on{border-color:var(--gold);background:#FFF3DA}
+.sf-s.on{border-color:var(--gold);background:#FADFE8}
 .sf-s.run{animation:csPop .5s ease}
 .sf-s .sf-n{display:block;font:600 11px var(--mono);color:#9A5468;margin-bottom:3px}
 .sf-s .ico{display:block;margin:0 auto 3px}
-.sf-a{align-self:center;color:#C98A3A;font-weight:700}
+.sf-a{align-self:center;color:#D4688A;font-weight:700}
 .cb-r{border:2px solid #E6C6D1;border-radius:12px;background:#fff;padding:10px 12px;margin-top:8px}
 .cb-r b{font:600 14px var(--disp)}
 .cb-r small{display:block;font-size:12px;color:#6b4a56;margin:2px 0 6px;line-height:1.45}
 .cb-seg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:7px}
 .cb-seg button{appearance:none;-webkit-appearance:none;border:1.5px solid #E6C6D1;background:#fff;color:var(--ink);font:12px var(--sans);padding:4px 11px;border-radius:14px;cursor:pointer;transition:background .2s,border-color .2s}
 .cb-seg button.on[data-s="2"]{background:#CDEBD8;border-color:#3c9d68}
-.cb-seg button.on[data-s="1"]{background:#FFF0B8;border-color:#C98A3A}
+.cb-seg button.on[data-s="1"]{background:#F6C1D3;border-color:#D4688A}
 .cb-seg button.on[data-s="0"]{background:#F9D4CB;border-color:#8E2B3C}
 .ex-i{appearance:none;-webkit-appearance:none;display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;border:2px solid #E6C6D1;border-radius:12px;background:#fff;padding:9px 12px;margin-top:7px;cursor:pointer;font:inherit;color:inherit;transition:border-color .25s,background .25s}
 .ex-i:hover{border-color:var(--gold)}
@@ -876,15 +876,24 @@ details.cx>.cx-b>*:first-child{margin-top:0}details.cx>.cx-b>*:last-child{margin
 
 /* Visual interaktif yang bisa dilipat: kotak seperti card "Contoh", dengan aksen emas */
 .vz-fold{margin:12px 0;}
-.vz-fold > .vz-h{cursor:pointer;user-select:none;background:#F8EAD8;border-left:4px solid #C98A3A;border-radius:10px;padding:12px 16px;margin:0;font-family:var(--sans);font-weight:700;font-size:14px;color:#7A394D;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
-.vz-fold > .vz-h::before{content:"\25B8";width:auto;height:auto;background:none;border-radius:0;transform:none;color:#C98A3A;font-size:14px;transition:transform .15s;align-self:center;}
+.vz-fold.folded{display:block!important;gap:0!important;row-gap:0!important;padding:0!important;}
+.vz-fold > .vz-h{cursor:pointer;user-select:none;background:#F4DCE4;border-left:4px solid #D4688A;border-radius:10px;padding:12px 16px;margin:0;font-family:var(--sans);font-weight:700;font-size:14px;color:#7A394D;display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;}
+.vz-fold > .vz-h::before{content:"\25B8";width:auto;height:auto;background:none;border-radius:0;transform:none;color:#D4688A;font-size:14px;transition:transform .15s;align-self:flex-start;margin-top:1px;flex:none;order:0;}
 .vz-fold:not(.folded) > .vz-h::before{transform:rotate(90deg);}
 .vz-fold:not(.folded) > .vz-h{margin-bottom:10px;}
+.vz-fold > .vz-h .fold-title{order:1;flex:1 1 calc(100% - 26px);min-width:0;}
+.vz-fold > .vz-h .fold-tag{order:2;margin-left:22px;font-family:var(--mono);font-weight:400;font-size:10px;color:#8A6A78;background:rgba(212,104,138,.18);border-radius:4px;padding:1px 6px;}
+.vz-fold > .vz-h .fold-hint{order:3;margin-left:auto;font-family:var(--sans);font-size:11px;font-weight:400;color:#8A6A78;white-space:nowrap;}
+.vz-fold > .vz-h .vz-s{order:4;font-weight:400;flex-basis:100%;margin:0 0 0 22px;}
 .vz-fold.folded > .vz-h .vz-s{display:none;}
-.vz-fold > .vz-h .vz-s{font-weight:400;}
-.vz-fold > .vz-h .fold-tag{font-family:var(--mono);font-weight:400;font-size:10px;color:#8A6A78;background:rgba(201,138,58,.18);border-radius:4px;padding:1px 6px;}
-.vz-fold > .vz-h .fold-hint{margin-left:auto;font-family:var(--sans);font-size:11px;font-weight:400;color:#8A6A78;white-space:nowrap;}
 .vz-fold.folded > *:not(.vz-h){height:0!important;min-height:0!important;max-height:0!important;overflow:hidden!important;visibility:hidden!important;margin:0!important;padding:0!important;border:0!important;}
+/* jarak ke elemen sesudahnya seragam */
+.vz-fold + details,.vz-fold + .fold,.vz-fold + .vz-full,.vz-fold + h3{margin-top:12px;}
+.vz-full{margin:12px 0;}
+.vz-full + p,.vz-full + ul,.vz-full + h3{margin-top:12px;}
+/* Callout: aksen kiri lembut dengan label kecil */
+.callout{background:linear-gradient(90deg,rgba(212,104,138,.16),rgba(212,104,138,.05));border:0;border-left:4px solid #D4688A;border-radius:10px;padding:11px 16px 12px;font-size:13.5px;line-height:1.6;color:#401E29;}
+.callout::before{content:"POIN KUNCI";display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;font-weight:600;color:#983A59;margin-bottom:3px;}
 </style>
 </head>
 <body>
@@ -1169,7 +1178,7 @@ const ANS=[
  ex:'Kedai kopi memberi promo agar warga sekitar yang biasanya membeli dua kali seminggu menjadi empat kali seminggu.',
  hn:'',
  why:'Memakai resources dan capabilities yang sudah ada. Di pasar mature berarti merebut pangsa pesaing, sehingga bisa memancing retaliation.'},
-{n:'Product development',p:1,m:0,pi:'🥐',pl:'Roti',mi:'🏘️',ml:'Warga sekitar',rl:'Lebih tinggi',w:55,c:'#C98A3A',
+{n:'Product development',p:1,m:0,pi:'🥐',pl:'Roti',mi:'🏘️',ml:'Warga sekitar',rl:'Lebih tinggi',w:55,c:'#D4688A',
  d:'Mengembangkan <b>produk baru</b> untuk <b>pasar yang sudah dilayani</b>.',
  ex:'Kedai kopi yang tadinya hanya jual minuman mulai menjual roti dan sandwich ke pelanggan yang sama.',
  hn:'Apple dengan iPod, iTunes, dan iPhone.',
@@ -1208,24 +1217,24 @@ const VZH=t=>`<div class="vz-h">${t}</div>`;
 /* Ikon kawaii (SVG) */
 const FACE=(x,y)=>`<g stroke="none"><circle cx="${x-4.5}" cy="${y}" r="1.7" fill="#5A2A3A"/><circle cx="${x+4.5}" cy="${y}" r="1.7" fill="#5A2A3A"/><ellipse cx="${x-8}" cy="${y+3.5}" rx="2.4" ry="1.5" fill="#F58FA0" opacity=".75"/><ellipse cx="${x+8}" cy="${y+3.5}" rx="2.4" ry="1.5" fill="#F58FA0" opacity=".75"/></g><path d="M${x-2} ${y+3} q2 2.2 4 0" stroke-width="1.6"/>`;
 const ICO={
-tag:()=>`<path d="M7 9h17l17 17-15 15L7 24z" fill="#FFD9A0"/><circle cx="14.5" cy="16.5" r="2.4" fill="#fff"/><path d="M14.5 16.5Q9 8 4 11" stroke-width="1.6"/>${FACE(25,26)}<circle cx="39" cy="9" r="6.5" fill="#F58FA0"/><path d="M39 6v6M36.5 9.8L39 12.3l2.5-2.5" stroke="#fff" stroke-width="1.8"/>`,
+tag:()=>`<path d="M7 9h17l17 17-15 15L7 24z" fill="#F3ACC4"/><circle cx="14.5" cy="16.5" r="2.4" fill="#fff"/><path d="M14.5 16.5Q9 8 4 11" stroke-width="1.6"/>${FACE(25,26)}<circle cx="39" cy="9" r="6.5" fill="#F58FA0"/><path d="M39 6v6M36.5 9.8L39 12.3l2.5-2.5" stroke="#fff" stroke-width="1.8"/>`,
 frog:()=>`<ellipse cx="24" cy="30" rx="17" ry="12" fill="#BFE8C8"/><circle cx="14" cy="17" r="7" fill="#BFE8C8"/><circle cx="34" cy="17" r="7" fill="#BFE8C8"/><circle cx="14" cy="17" r="2.2" fill="#5A2A3A" stroke="none"/><circle cx="34" cy="17" r="2.2" fill="#5A2A3A" stroke="none"/><ellipse cx="12" cy="32" rx="2.6" ry="1.6" fill="#F58FA0" stroke="none" opacity=".75"/><ellipse cx="36" cy="32" rx="2.6" ry="1.6" fill="#F58FA0" stroke="none" opacity=".75"/><path d="M19 30q5 5 10 0" stroke-width="1.6"/><ellipse cx="10" cy="41" rx="5" ry="2.800" fill="#A8DDB5"/><ellipse cx="38" cy="41" rx="5" ry="2.800" fill="#A8DDB5"/>`,
-bulb:()=>`<path d="M24 5a13 13 0 0 0-7 24v4h14v-4A13 13 0 0 0 24 5z" fill="#FFE29A"/><rect x="18" y="35" width="12" height="6" rx="2.5" fill="#E7C7D3"/>${FACE(24,19)}<path d="M5 14h4M7 7l3 3M43 14h-4M41 7l-3 3M3 24h4M45 24h-4" stroke-width="1.7"/>`,
+bulb:()=>`<path d="M24 5a13 13 0 0 0-7 24v4h14v-4A13 13 0 0 0 24 5z" fill="#F2A7C0"/><rect x="18" y="35" width="12" height="6" rx="2.5" fill="#E7C7D3"/>${FACE(24,19)}<path d="M5 14h4M7 7l3 3M43 14h-4M41 7l-3 3M3 24h4M45 24h-4" stroke-width="1.7"/>`,
 star:()=>`<path d="M24.0 4.0L27.8 10.0L34.0 6.7L34.3 13.7L41.3 14.0L38.0 20.2L44.0 24.0L38.0 27.8L41.3 34.0L34.3 34.3L34.0 41.3L27.8 38.0L24.0 44.0L20.2 38.0L14.0 41.3L13.7 34.3L6.7 34.0L10.0 27.8L4.0 24.0L10.0 20.2L6.7 14.0L13.7 13.7L14.0 6.7L20.2 10.0z" fill="#FF9F8A"/>${FACE(24,23)}`,
-note:()=>`<path d="M9 6h23l8 8v28H9z" fill="#E4D6F7"/><path d="M32 6v8h8" fill="#fff"/>${FACE(23,27)}<path class="pen" d="M33 43l9-9 4 4-9 9-5 1z" fill="#FFD27A"/>`,
+note:()=>`<path d="M9 6h23l8 8v28H9z" fill="#E4D6F7"/><path d="M32 6v8h8" fill="#fff"/>${FACE(23,27)}<path class="pen" d="M33 43l9-9 4 4-9 9-5 1z" fill="#EE8BAC"/>`,
 ninja:()=>`<circle cx="24" cy="26" r="16" fill="#FFE3D0"/><path d="M8.200 20h31.600a16 16 0 0 1 .4 5H7.800a16 16 0 0 1 .4-5z" fill="#7A394D"/><circle cx="18" cy="22.500" r="2.300" fill="#fff" stroke="none"/><circle cx="30" cy="22.500" r="2.300" fill="#fff" stroke="none"/><circle cx="18.500" cy="22.800" r="1" fill="#5A2A3A" stroke="none"/><circle cx="30.500" cy="22.800" r="1" fill="#5A2A3A" stroke="none"/><ellipse cx="14" cy="31" rx="2.400" ry="1.500" fill="#F58FA0" stroke="none" opacity=".75"/><ellipse cx="34" cy="31" rx="2.400" ry="1.500" fill="#F58FA0" stroke="none" opacity=".75"/><path d="M22 32q2 2.200 4 0" stroke-width="1.6"/><path d="M40 21l6-3M40 24l6 4" stroke-width="2.200"/>`,
-flag:()=>`<path d="M5 43q19-16 38 0z" fill="#BFE8C8"/><path d="M20 33V6"/><circle cx="20" cy="5" r="2" fill="#FFD27A"/><path d="M20 7h20l-5 7 5 7H20z" fill="#FF9F8A"/><circle cx="26" cy="12.500" r="1.400" fill="#5A2A3A" stroke="none"/><circle cx="33" cy="12.500" r="1.400" fill="#5A2A3A" stroke="none"/><path d="M28 15.500q1.500 1.600 3 0" stroke-width="1.4"/>`,
+flag:()=>`<path d="M5 43q19-16 38 0z" fill="#BFE8C8"/><path d="M20 33V6"/><circle cx="20" cy="5" r="2" fill="#EE8BAC"/><path d="M20 7h20l-5 7 5 7H20z" fill="#FF9F8A"/><circle cx="26" cy="12.500" r="1.400" fill="#5A2A3A" stroke="none"/><circle cx="33" cy="12.500" r="1.400" fill="#5A2A3A" stroke="none"/><path d="M28 15.500q1.500 1.600 3 0" stroke-width="1.4"/>`,
 bullseye:()=>`<circle cx="24" cy="26" r="17" fill="#fff"/><circle cx="24" cy="26" r="12" fill="#F7B7C6"/><circle cx="24" cy="26" r="7" fill="#fff"/><circle cx="24" cy="26" r="3" fill="#E8607A"/><path d="M24 26L40 9M40 9l.5-5M40 9l5-.5M37 12l.5-5M37 12l5-.5" stroke-width="1.800"/>`,
 arrow:()=>`<path d="M5 12h31"/><path d="M36 5l11 7-11 7z" fill="#F7B7C6"/><path d="M5 12L1 6M5 12l-4 6M11 12L7 6M11 12l-4 6" stroke-width="1.800"/>`,
-shield:()=>`<path d="M24 4l17 5v13c0 11-7.500 18-17 22-9.500-4-17-11-17-22V9z" fill="#CFE0F7"/><path d="M24 10l1.700 3.400 3.800.5-2.800 2.600.7 3.800L24 18.600l-3.400 1.700.7-3.800-2.800-2.600 3.800-.5z" fill="#FFD27A" stroke-width="1.400"/>${FACE(24,28)}`,
-shop:()=>`<rect x="9" y="17" width="30" height="23" rx="2" fill="#FFF3DA"/><path d="M5 18l3-11h32l3 11z" fill="#F7B7C6"/><path d="M16 7l-1.500 11M24 7v11M32 7l1.500 11"/><path d="M4 40h40"/>${FACE(24,28)}`,
+shield:()=>`<path d="M24 4l17 5v13c0 11-7.500 18-17 22-9.500-4-17-11-17-22V9z" fill="#CFE0F7"/><path d="M24 10l1.700 3.400 3.800.5-2.800 2.600.7 3.800L24 18.600l-3.400 1.700.7-3.800-2.800-2.600 3.800-.5z" fill="#EE8BAC" stroke-width="1.400"/>${FACE(24,28)}`,
+shop:()=>`<rect x="9" y="17" width="30" height="23" rx="2" fill="#FADFE8"/><path d="M5 18l3-11h32l3 11z" fill="#F7B7C6"/><path d="M16 7l-1.500 11M24 7v11M32 7l1.500 11"/><path d="M4 40h40"/>${FACE(24,28)}`,
 sprout:()=>`<path d="M14 28h20l-3 14H17z" fill="#F2B28C"/><path d="M24 28V17"/><path d="M24 20c-1-9-8-11-14-9 0 8 6 12 14 9z" fill="#BFE8C8"/><path d="M24 17c1-8 8-10 14-8 0 8-6 11-14 8z" fill="#A8DDB5"/>${FACE(24,34)}`,
-box:()=>`<rect x="7" y="15" width="34" height="26" rx="3" fill="#F2D2A9"/><rect x="5" y="9" width="38" height="8" rx="3" fill="#E8BE86"/><path d="M20 9v8M28 9v8"/>${FACE(24,29)}`,
+box:()=>`<rect x="7" y="15" width="34" height="26" rx="3" fill="#E9B2C4"/><rect x="5" y="9" width="38" height="8" rx="3" fill="#DC92AB"/><path d="M20 9v8M28 9v8"/>${FACE(24,29)}`,
 factory:()=>`<path d="M5 41V26l9 6v-6l9 6v-6l9 6V14h9v27z" fill="#E4D6F7"/><circle cx="36" cy="8" r="3.200" fill="#fff"/><circle cx="42" cy="4.500" r="2.200" fill="#fff"/>${FACE(19,35)}`,
-truck:()=>`<rect x="3" y="11" width="27" height="23" rx="3" fill="#FFF3DA"/><path d="M30 19h9l7 8v7H30z" fill="#F7B7C6"/><path d="M34 22h4l4 5h-8z" fill="#fff" stroke-width="1.500"/><circle cx="14" cy="36" r="5" fill="#7A394D"/><circle cx="14" cy="36" r="1.600" fill="#fff" stroke="none"/><circle cx="37" cy="36" r="5" fill="#7A394D"/><circle cx="37" cy="36" r="1.600" fill="#fff" stroke="none"/>${FACE(16.500,21)}`,
+truck:()=>`<rect x="3" y="11" width="27" height="23" rx="3" fill="#FADFE8"/><path d="M30 19h9l7 8v7H30z" fill="#F7B7C6"/><path d="M34 22h4l4 5h-8z" fill="#fff" stroke-width="1.500"/><circle cx="14" cy="36" r="5" fill="#7A394D"/><circle cx="14" cy="36" r="1.600" fill="#fff" stroke="none"/><circle cx="37" cy="36" r="5" fill="#7A394D"/><circle cx="37" cy="36" r="1.600" fill="#fff" stroke="none"/>${FACE(16.500,21)}`,
 rival:()=>`<circle cx="24" cy="27" r="16" fill="#FF9F8A"/><path d="M11 15l-2-9 8 5zM37 15l2-9-8 5z" fill="#FF9F8A"/><path d="M13 21l8 3M35 21l-8 3" stroke-width="2"/><circle cx="18" cy="27" r="1.800" fill="#5A2A3A" stroke="none"/><circle cx="30" cy="27" r="1.800" fill="#5A2A3A" stroke="none"/><path d="M20 35q4-3.500 8 0" stroke-width="1.800"/>`,
 building:()=>`<rect x="10" y="7" width="28" height="34" rx="3" fill="#CFE0F7"/><rect x="15" y="12" width="6" height="5" rx="1" fill="#fff" stroke-width="1.500"/><rect x="27" y="12" width="6" height="5" rx="1" fill="#fff" stroke-width="1.500"/>${FACE(24,26)}<rect x="20" y="35" width="8" height="6" rx="1" fill="#fff" stroke-width="1.500"/>`,
-mail:()=>`<rect x="6" y="12" width="36" height="26" rx="3" fill="#FFF3DA"/><path d="M6 15l18 13 18-13"/>${FACE(24,34)}<circle cx="38" cy="10" r="5.5" fill="#F58FA0"/><path d="M38 7.5v5M38 14.5v.1" stroke="#fff" stroke-width="1.8"/>`,
+mail:()=>`<rect x="6" y="12" width="36" height="26" rx="3" fill="#FADFE8"/><path d="M6 15l18 13 18-13"/>${FACE(24,34)}<circle cx="38" cy="10" r="5.5" fill="#F58FA0"/><path d="M38 7.5v5M38 14.5v.1" stroke="#fff" stroke-width="1.8"/>`,
 wagon:()=>`<rect x="5" y="13" width="31" height="17" rx="3" fill="#F7B7C6"/><path d="M36 21h9M44 19v4" stroke-width="2"/><circle cx="14" cy="35" r="5" fill="#7A394D"/><circle cx="14" cy="35" r="1.6" fill="#fff" stroke="none"/><circle cx="29" cy="35" r="5" fill="#7A394D"/><circle cx="29" cy="35" r="1.6" fill="#fff" stroke="none"/>${FACE(20.5,21)}`,
 globe:()=>`<circle cx="24" cy="24" r="18" fill="#CFE0F7"/><path d="M6.500 24h35M24 6c-8 9-8 27 0 36M24 6c8 9 8 27 0 36" stroke-width="1.400"/><ellipse cx="24" cy="25" rx="10" ry="6.500" fill="#CFE0F7" stroke="none"/>${FACE(24,24)}`
 };
@@ -1344,7 +1353,7 @@ const ang=-Math.max(-10,Math.min(10,d*0.15));document.getElementById('tc-beam').
 document.getElementById('tc-av').textContent=A;document.getElementById('tc-mv').textContent=M;document.getElementById('tc-pa').textContent=A;document.getElementById('tc-pm').textContent=M;
 let t,c,x;
 if(d>=30){t='Vertical integration';c='#8E2B3C';x='Transaction cost di pasar <b>jauh lebih besar</b> daripada biaya administrasi internal: lebih murah mengerjakan sendiri dan masuk ke tahap itu.'}
-else if(d>=8){t='Produksi sendiri (internal)';c='#C98A3A';x='Biaya internal lebih rendah daripada membeli di pasar, jadi aktivitas dipertahankan di dalam.'}
+else if(d>=8){t='Produksi sendiri (internal)';c='#D4688A';x='Biaya internal lebih rendah daripada membeli di pasar, jadi aktivitas dipertahankan di dalam.'}
 else if(d>-8){t='Hampir impas';c='#6b4a56';x='Kedua pilihan hampir sebanding. Pertimbangkan apakah aktivitas ini krusial bagi competitive advantage.'}
 else{t='Outsource';c='#3c9d68';x='Biaya administrasi internal lebih besar daripada transaction cost di pasar (organisasi terlalu besar dan birokratis): serahkan ke spesialis.';
  if(cr){t='Outsource? Tahan dulu';c='#B3261E';x='Secara biaya outsource lebih murah, <b>tetapi aktivitas ini krusial</b>. Menurut slide dosen, jangan meng-outsource aktivitas yang mengikis resources dan capabilities untuk menguasai nasib sendiri (risiko <b>hollowing out</b>).'}}
@@ -1357,7 +1366,7 @@ return `<div class="vz">${VZH('Timbangan keputusan <span class="vz-s">geser slid
 <div class="tc-v" id="tc-v" style="border-left-color:#6b4a56"><b style="color:#6b4a56">Hampir impas</b><p>Kedua pilihan hampir sebanding. Pertimbangkan apakah aktivitas ini krusial bagi competitive advantage.</p></div><div class="ans-leg">Ambang angka hanya ilustrasi; aturan Williamson tidak menyebut angka pasti.</div></div>`}
 
 /* ===== Tambahan: Uppsala, First vs Late mover, aksi ikon kartu ===== */
-ICO.snack=()=>`<ellipse cx="17" cy="42" rx="4.500" ry="2.600" fill="#F2B28C"/><ellipse cx="31" cy="42" rx="4.500" ry="2.600" fill="#F2B28C"/><circle cx="24" cy="24" r="17" fill="#F5D7AE"/><circle cx="14" cy="15" r="1.800" fill="#B07A5A" stroke="none"/><circle cx="34" cy="14" r="1.800" fill="#B07A5A" stroke="none"/><circle cx="37" cy="27" r="1.800" fill="#B07A5A" stroke="none"/><circle cx="11" cy="28" r="1.800" fill="#B07A5A" stroke="none"/>${FACE(24,23)}`;
+ICO.snack=()=>`<ellipse cx="17" cy="42" rx="4.500" ry="2.600" fill="#F2B28C"/><ellipse cx="31" cy="42" rx="4.500" ry="2.600" fill="#F2B28C"/><circle cx="24" cy="24" r="17" fill="#ECB7C9"/><circle cx="14" cy="15" r="1.800" fill="#B07A5A" stroke="none"/><circle cx="34" cy="14" r="1.800" fill="#B07A5A" stroke="none"/><circle cx="37" cy="27" r="1.800" fill="#B07A5A" stroke="none"/><circle cx="11" cy="28" r="1.800" fill="#B07A5A" stroke="none"/>${FACE(24,23)}`;
 
 /* --- Uppsala: tangga bertahap --- */
 const UPP=[
@@ -1377,7 +1386,7 @@ function uppGo(i){i=Math.max(0,Math.min(UPP.length-1,i));uppI=i;const m=document
 function UPPVIS(){uppI=0;
 const steps=UPP.map((s,i)=>`<button type="button" class="upp-step${i===0?' past cur':''}" style="height:${64+i*26}px" onclick="uppGo(${i})"><span class="upp-ic">${ico(s.ic,30)}</span><span class="upp-n">${s.n}</span></button>`).join('');
 const meter=(id,l,col)=>`<div class="upp-me"><span>${l}</span><span class="upp-tr"><i id="upp-b${id}" style="width:${UPP[0][id]}%;background:${col}"></i></span></div>`;
-return `<div class="vz">${VZH('Tangga internasionalisasi <span class="vz-s">naikkan tahap, lihat pengetahuan dan komitmen ikut naik</span>')}<div class="upp-st"><div class="upp-m" id="upp-m" style="left:12.5%;bottom:67px">${ico('snack',40)}</div>${steps}</div><div class="sc-btns"><button type="button" class="sc-btn" id="upp-prev" onclick="uppGo(uppI-1)" disabled>← Turun</button><button type="button" class="sc-btn on" id="upp-next" onclick="uppGo(uppI+1)">Naik satu tahap →</button><button type="button" class="sc-btn" onclick="uppGo(0)">Ulangi</button></div><div class="upp-meters">${meter('k','Market knowledge','#3c9d68')}${meter('c','Market commitment','#C98A3A')}${meter('d','Psychic distance yang berani dijangkau','#8E2B3C')}</div><div class="vc-cap" id="upp-cap"><b>1. ${UPP[0].n}.</b> ${UPP[0].cap}</div><div class="ans-leg">Empat tahap ini ilustrasi dari pola "ekspor dulu, baru anak usaha" di Henry; angka batangnya hanya gambaran.</div></div>`}
+return `<div class="vz">${VZH('Tangga internasionalisasi <span class="vz-s">naikkan tahap, lihat pengetahuan dan komitmen ikut naik</span>')}<div class="upp-st"><div class="upp-m" id="upp-m" style="left:12.5%;bottom:67px">${ico('snack',40)}</div>${steps}</div><div class="sc-btns"><button type="button" class="sc-btn" id="upp-prev" onclick="uppGo(uppI-1)" disabled>← Turun</button><button type="button" class="sc-btn on" id="upp-next" onclick="uppGo(uppI+1)">Naik satu tahap →</button><button type="button" class="sc-btn" onclick="uppGo(0)">Ulangi</button></div><div class="upp-meters">${meter('k','Market knowledge','#3c9d68')}${meter('c','Market commitment','#D4688A')}${meter('d','Psychic distance yang berani dijangkau','#8E2B3C')}</div><div class="vc-cap" id="upp-cap"><b>1. ${UPP[0].n}.</b> ${UPP[0].cap}</div><div class="ans-leg">Empat tahap ini ilustrasi dari pola "ekspor dulu, baru anak usaha" di Henry; angka batangnya hanya gambaran.</div></div>`}
 
 /* --- First mover vs late mover: slider waktu --- */
 const FM_Y=t=>105-88/(1+Math.exp(-(t-50)/13));
@@ -1399,10 +1408,10 @@ const zone=(a,b,col,l)=>`<rect x="${FM_X(a)}" y="4" width="${FM_X(b)-FM_X(a)}" h
 const curve=fmPath(100);
 const bar=(id,l,col)=>`<div class="upp-me"><span>${l}</span><span class="upp-tr"><i id="fm-b${id}" style="width:${{a:35,r:40,c:55}[id]}%;background:${col}"></i></span></div>`;
 const pin=(t,l,dy)=>`<g><circle cx="${FM_X(t)}" cy="${FM_Y(t)}" r="3" fill="#8E2B3C" stroke="#fff" stroke-width="1"/><text x="${FM_X(t)}" y="${FM_Y(t)+dy}" text-anchor="middle" font-size="7" font-family="IBM Plex Mono,monospace" fill="#8E2B3C">${l}</text></g>`;
-return `<div class="vz">${VZH('Kapan masuk pasar? <span class="vz-s">geser waktu masuk, lihat untung dan ruginya berubah</span>')}<svg class="fm-svg" viewBox="0 0 300 118" role="img" aria-label="Kurva adopsi pasar dan waktu masuk">${zone(0,25,'#FFF0D2','FIRST MOVER')}${zone(25,60,'#FBE3E9','FAST FOLLOWER')}${zone(60,100,'#E6F3EA','LATE MOVER')}<path d="${curve}" fill="none" stroke="#D9B8C4" stroke-width="2" stroke-linecap="round"/><path id="fm-fill" d="${fmPath(50)}" fill="none" stroke="#C98A3A" stroke-width="3" stroke-linecap="round"/>${pin(22,'DSC 2012',-7)}${pin(72,'Gillette 2015',-7)}<g id="fm-mk" style="transform:translate(${FM_X(50)}px,${FM_Y(50)}px);transition:transform .25s ease"><circle r="6" fill="#C98A3A" stroke="#fff" stroke-width="2"/></g><text x="150" y="116" text-anchor="middle" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">waktu → (adopsi pasar naik)</text></svg>
+return `<div class="vz">${VZH('Kapan masuk pasar? <span class="vz-s">geser waktu masuk, lihat untung dan ruginya berubah</span>')}<svg class="fm-svg" viewBox="0 0 300 118" role="img" aria-label="Kurva adopsi pasar dan waktu masuk">${zone(0,25,'#F9D8E3','FIRST MOVER')}${zone(25,60,'#FBE3E9','FAST FOLLOWER')}${zone(60,100,'#E6F3EA','LATE MOVER')}<path d="${curve}" fill="none" stroke="#D9B8C4" stroke-width="2" stroke-linecap="round"/><path id="fm-fill" d="${fmPath(50)}" fill="none" stroke="#D4688A" stroke-width="3" stroke-linecap="round"/>${pin(22,'DSC 2012',-7)}${pin(72,'Gillette 2015',-7)}<g id="fm-mk" style="transform:translate(${FM_X(50)}px,${FM_Y(50)}px);transition:transform .25s ease"><circle r="6" fill="#D4688A" stroke="#fff" stroke-width="2"/></g><text x="150" y="116" text-anchor="middle" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">waktu → (adopsi pasar naik)</text></svg>
 <input type="range" id="fm-t" class="fm-rng" min="0" max="100" value="50" oninput="fmUpd()" aria-label="Waktu masuk pasar">
 <div class="tc-pre"><span>Lompat ke:</span><button type="button" onclick="fmSet(10)">Pionir</button><button type="button" onclick="fmSet(22)">DSC (2012)</button><button type="button" onclick="fmSet(72)">Gillette (Sep 2015)</button></div>
-<div class="upp-meters">${bar('a','Keunggulan awal (reputasi, switching costs, standar)','#C98A3A')}${bar('r','Risiko dan biaya merintis','#E08A6B')}${bar('c','Kepastian pasar','#3c9d68')}</div>
+<div class="upp-meters">${bar('a','Keunggulan awal (reputasi, switching costs, standar)','#D4688A')}${bar('r','Risiko dan biaya merintis','#E08A6B')}${bar('c','Kepastian pasar','#3c9d68')}</div>
 <div class="tc-v fm-v" id="fm-v"><span class="fm-vi">${ico('frog',38)}</span><div><b>Fast follower</b><p>Menyusul dengan versi yang lebih baik saat pasar mulai terbukti. Risiko lebih rendah, tetapi first mover sudah punya pelanggan dan reputasi.</p></div></div>
 <div class="ans-leg">Kasus slide: DSC (berdiri 2012) menguasai sekitar 54% pangsa online pada 2015, Gillette Shave Club (Sep 2015) sekitar 21%. Posisi titik dan batang hanya ilustrasi kecenderungan, bukan angka dari slide.</div></div>`}
 
@@ -1435,12 +1444,12 @@ const INTL=[
  ex:'Menu inti dari pusat, hanya sedikit disesuaikan di tiap negara.'}
 ];
 function intlNet(a){const xs=[50,150,250],cy=26,sy=92;let ln='',nodes='';
- const L=(x1,y1,x2,y2,w)=>`<path class="nf" d="M${x1} ${y1}L${x2} ${y2}" stroke="#C98A3A" stroke-width="${w}" fill="none"/>`;
+ const L=(x1,y1,x2,y2,w)=>`<path class="nf" d="M${x1} ${y1}L${x2} ${y2}" stroke="#D4688A" stroke-width="${w}" fill="none"/>`;
  if(a.mode==='global'||a.mode==='intl'||a.mode==='trans'){xs.forEach(x=>{ln+=L(150,cy+14,x,sy-4,a.mode==='global'?3:2)})}
- if(a.mode==='trans'){ln+=L(72,sy+12,128,sy+12,2)+L(172,sy+12,228,sy+12,2)+`<path class="nf" d="M50 ${sy+30}Q150 ${sy+58} 250 ${sy+30}" stroke="#C98A3A" stroke-width="2" fill="none"/>`}
+ if(a.mode==='trans'){ln+=L(72,sy+12,128,sy+12,2)+L(172,sy+12,228,sy+12,2)+`<path class="nf" d="M50 ${sy+30}Q150 ${sy+58} 250 ${sy+30}" stroke="#D4688A" stroke-width="2" fill="none"/>`}
  nodes+=`<rect x="128" y="${cy-14}" width="44" height="28" rx="8" fill="#E4D6F7" stroke="#7A394D" stroke-width="2"/><text x="150" y="${cy+4}" text-anchor="middle" font-size="9" font-family="IBM Plex Mono,monospace" fill="#5A2A3A">PUSAT</text>`;
  xs.forEach((x,i)=>{nodes+=`<rect x="${x-22}" y="${sy-2}" width="44" height="28" rx="6" fill="${a.col[i]}" stroke="#7A394D" stroke-width="2"/><path d="M${x-22} ${sy+8}h44" stroke="#7A394D" stroke-width="1.5"/>`;
-  if(a.mode==='intl'||a.mode==='trans')nodes+=`<circle cx="${x+13}" cy="${sy-2}" r="4" fill="#FFD27A" stroke="#7A394D" stroke-width="1.5"/>`;});
+  if(a.mode==='intl'||a.mode==='trans')nodes+=`<circle cx="${x+13}" cy="${sy-2}" r="4" fill="#EE8BAC" stroke="#7A394D" stroke-width="1.5"/>`;});
  return `<svg class="intl-net" viewBox="0 0 300 154" aria-hidden="true">${ln}${nodes}<text x="150" y="148" text-anchor="middle" font-size="8.5" font-family="IBM Plex Mono,monospace" fill="#7A394D">${a.lbl}</text></svg>`}
 function intlDetail(i){const a=INTL[i];return `<div class="ans-dh"><b>${a.n}</b></div>${intlNet(a)}<p>${a.ide}</p><div class="eg"><span>Contoh sederhana (restoran cepat saji)</span>${a.ex}</div><div class="intl-pm"><div><b>Kekuatan</b><p>${a.plus}</p></div><div><b>Kelemahan</b><p>${a.minus}</p></div></div><div class="eg"><span>Contoh Henry</span>${a.hn}</div>`}
 function intlPick(i){document.querySelectorAll('.intl-cell').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));const el=document.getElementById('intl-d');if(!el)return;el.innerHTML=intlDetail(i);el.classList.remove('flip');void el.offsetWidth;el.classList.add('flip')}
@@ -1570,12 +1579,12 @@ const FF=[
 {n:'Substitusi',ic:'ninja',tip:'Kuat bila price-performance substitusi menarik. Substitusi menjadi batas atas harga yang bisa dikenakan industri.'},
 {n:'Pemasok',ic:'truck',tip:'Kuat bila pemasok terkonsentrasi, substitusinya sedikit, atau switching cost tinggi. Contoh Henry: Ryanair bergantung pada Boeing.'}
 ];
-const FF_LV=['Rendah','Sedang','Tinggi'],FF_COL=['#3c9d68','#C98A3A','#8E2B3C'];
+const FF_LV=['Rendah','Sedang','Tinggi'],FF_COL=['#3c9d68','#D4688A','#8E2B3C'];
 let ffL=[0,0,0,0,0],ffSel=0;
 const ffAng=i=>(-90+72*i)*Math.PI/180;
 function ffWedge(i){const a=ffAng(i),R=52,p=t=>(100+R*Math.cos(t)).toFixed(1)+' '+(100+R*Math.sin(t)).toFixed(1);return 'M100 100L'+p(a-Math.PI/5)+'A'+R+' '+R+' 0 0 1 '+p(a+Math.PI/5)+'Z'}
 function ffPos(i,l){const a=ffAng(i),d=37-4*l;return 'left:'+(50+d*Math.cos(a)).toFixed(1)+'%;top:'+(50+d*Math.sin(a)).toFixed(1)+'%;--dx:'+(-Math.cos(a)*7).toFixed(1)+'px;--dy:'+(-Math.sin(a)*7).toFixed(1)+'px'}
-function ffVerdict(p){if(p>=70)return['Industri relatif menarik','Tekanan kelima force masih rendah, jadi sebagian besar profit tetap di tangan incumbent.','#3c9d68'];if(p>=40)return['Tekanan sedang','Beberapa force sudah menggigit profit. Lihat force mana yang bisa dilemahkan atau dihindari.','#C98A3A'];return['Industri kurang menarik','Banyak force kuat sekaligus: profit industri tergerus dari banyak arah.','#8E2B3C']}
+function ffVerdict(p){if(p>=70)return['Industri relatif menarik','Tekanan kelima force masih rendah, jadi sebagian besar profit tetap di tangan incumbent.','#3c9d68'];if(p>=40)return['Tekanan sedang','Beberapa force sudah menggigit profit. Lihat force mana yang bisa dilemahkan atau dihindari.','#D4688A'];return['Industri kurang menarik','Banyak force kuat sekaligus: profit industri tergerus dari banyak arah.','#8E2B3C']}
 function ffUpd(){let area=0;
  FF.forEach((f,i)=>{const l=ffL[i],s=1-0.25*l;area+=s*s;
   const w=document.getElementById('ffw'+i);if(w)w.style.transform='scale('+s+')';
@@ -1591,11 +1600,11 @@ function ffUpd(){let area=0;
 function ffTap(i){ffL[i]=(ffL[i]+1)%3;ffSel=i;ffUpd()}
 function ffSet(a,sel){ffL=a.slice();ffSel=sel;ffUpd()}
 function FFVIS(){ffL=[0,0,0,0,0];ffSel=0;
-const pal=['#F7B7C6','#FFD9A0','#CFE0F7','#BFE8C8','#E4D6F7'];
+const pal=['#F7B7C6','#F3ACC4','#CFE0F7','#BFE8C8','#E4D6F7'];
 const wedges=FF.map((f,i)=>`<path class="ff-w" id="ffw${i}" d="${ffWedge(i)}" fill="${pal[i]}"/>`).join('');
 const chars=FF.map((f,i)=>`<button type="button" class="ff-c${i===0?' sel':''}" id="ffc${i}" style="${ffPos(i,0)}" onclick="ffTap(${i})">${ico(f.ic,30)}<span class="ff-n">${f.n}</span><span class="ff-lv" style="color:${FF_COL[0]}">${FF_LV[0]}</span></button>`).join('');
 const v=ffVerdict(100);
-return `<div class="vz">${VZH('Siapa yang menggigit kue profit? <span class="vz-s">ketuk tiap force untuk menguatkannya</span>')}<div class="ff-stage"><svg class="ff-cake" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="58" fill="#fff" stroke="#E6C6D1" stroke-width="2" stroke-dasharray="3 4"/>${wedges}<g stroke="#7A394D" fill="none" stroke-linecap="round" stroke-width="1.6"><circle cx="100" cy="100" r="12" fill="#FFF3DA"/><path id="ff-mouth" d="M95 105q5 5 10 0"/></g><g stroke="none"><circle cx="95.5" cy="99" r="1.6" fill="#5A2A3A"/><circle cx="104.5" cy="99" r="1.6" fill="#5A2A3A"/></g></svg>${chars}</div>
+return `<div class="vz">${VZH('Siapa yang menggigit kue profit? <span class="vz-s">ketuk tiap force untuk menguatkannya</span>')}<div class="ff-stage"><svg class="ff-cake" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="58" fill="#fff" stroke="#E6C6D1" stroke-width="2" stroke-dasharray="3 4"/>${wedges}<g stroke="#7A394D" fill="none" stroke-linecap="round" stroke-width="1.6"><circle cx="100" cy="100" r="12" fill="#FADFE8"/><path id="ff-mouth" d="M95 105q5 5 10 0"/></g><g stroke="none"><circle cx="95.5" cy="99" r="1.6" fill="#5A2A3A"/><circle cx="104.5" cy="99" r="1.6" fill="#5A2A3A"/></g></svg>${chars}</div>
 <div class="ff-pct"><b id="ff-pct">100%</b><span>sisa kue profit industri</span><span class="ans-bar"><i id="ff-bar" style="width:100%;background:${v[2]}"></i></span></div>
 <div class="tc-pre"><span>Coba skenario:</span><button type="button" onclick="ffSet([0,0,0,0,2],4)">Pemasok dominan (Ryanair dan Boeing)</button><button type="button" onclick="ffSet([0,0,2,0,0],2)">Pembeli raksasa (Wal-Mart)</button><button type="button" onclick="ffSet([2,2,2,2,2],0)">Semua force kuat</button><button type="button" onclick="ffSet([0,0,0,0,0],0)">Ulangi</button></div>
 <div class="vc-cap" id="ff-cap" style="margin-top:10px"><b>${FF[0].n} · ${FF_LV[0]}.</b> ${FF[0].tip}</div>
@@ -1630,7 +1639,7 @@ function LCVIS(){lcStop();lcPrev=-1;
 const chips=LC_ST.map((s,j)=>`<button type="button" class="lc-chip${j===0?' on':''}" onclick="lcGo(${[8,38,66,90][j]})">${s[0]}</button>`).join('');
 const slots=LC_RANK.map(()=>`<div class="lc-s"><span>${ico('shop',34)}</span></div>`).join('');
 return `<div class="vz">${VZH('Keramaian pasar dari waktu ke waktu <span class="vz-s">putar atau geser, lihat pesaing masuk dan keluar</span>')}<div class="lc-chips">${chips}<button type="button" class="sc-btn on" id="lc-play" onclick="lcPlay()">▶ Putar</button></div>
-<svg class="fm-svg lc-svg" viewBox="0 0 300 124" role="img" aria-label="Kurva penjualan sepanjang life cycle"><path d="${lcPath(100)}" fill="none" stroke="#D9B8C4" stroke-width="2" stroke-linecap="round"/><path id="lc-fill" d="${lcPath(8)}" fill="none" stroke="#C98A3A" stroke-width="3.2" stroke-linecap="round"/><svg id="lc-mk" x="${(LC_X(8)-12).toFixed(1)}" y="${(LC_Y(8)-23).toFixed(1)}" width="24" height="24" viewBox="0 0 48 48" fill="none" stroke="#7A394D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO.snack()}</svg><text x="150" y="121" text-anchor="middle" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">waktu → (garis = penjualan industri)</text></svg>
+<svg class="fm-svg lc-svg" viewBox="0 0 300 124" role="img" aria-label="Kurva penjualan sepanjang life cycle"><path d="${lcPath(100)}" fill="none" stroke="#D9B8C4" stroke-width="2" stroke-linecap="round"/><path id="lc-fill" d="${lcPath(8)}" fill="none" stroke="#D4688A" stroke-width="3.2" stroke-linecap="round"/><svg id="lc-mk" x="${(LC_X(8)-12).toFixed(1)}" y="${(LC_Y(8)-23).toFixed(1)}" width="24" height="24" viewBox="0 0 48 48" fill="none" stroke="#7A394D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICO.snack()}</svg><text x="150" y="121" text-anchor="middle" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">waktu → (garis = penjualan industri)</text></svg>
 <input type="range" id="lc-t" class="fm-rng" min="0" max="100" step="0.5" value="8" oninput="lcStop();lcUpd()" aria-label="Waktu dalam life cycle">
 <div class="lc-plaza" id="lc-plaza">${slots}</div>
 <div class="upp-meters"><div class="upp-me"><span>Jumlah pesaing di pasar: <b id="lc-n">2</b></span><span></span></div><div class="upp-me"><span>Profit industri: <b id="lc-pt">negatif</b></span><span class="lc-pm"><u></u><i id="lc-pb" style="left:30%;width:20%;background:#B3261E"></i></span></div></div>
@@ -1639,8 +1648,8 @@ return `<div class="vz">${VZH('Keramaian pasar dari waktu ke waktu <span class="
 
 /* --- Sesi 3: VRIO sebagai gerbang ujian --- */
 const VR=[['V','Valuable','Memanfaatkan peluang atau menetralkan ancaman?'],['R','Rare','Hanya dimiliki sedikit pesaing?'],['I','Costly to imitate','Mahal atau sulit ditiru pihak lain?'],['O','Organization','Organisasi sudah tertata untuk memakainya?']];
-const VR_RES=[['Competitive disadvantage','Capability tidak membantu memanfaatkan peluang atau menetralkan ancaman.','#8E2B3C'],['Competitive parity','Banyak pesaing punya capability yang sama.','#6b4a56'],['Temporary competitive advantage','Unggul untuk sementara, lalu pesaing menyusul.','#C98A3A'],['Potensi keunggulan belum termanfaatkan','Organisasi belum tertata untuk memakai capability yang valuable, rare, dan sulit ditiru.','#B86A2A'],['Sustainable competitive advantage','Valuable, rare, costly to imitate, dan didukung organisasi.','#3c9d68']];
-const VR_BC=['#E3C3CE','#CFE0F7','#BFE8C8','#FFD27A','#F7B7C6'];
+const VR_RES=[['Competitive disadvantage','Capability tidak membantu memanfaatkan peluang atau menetralkan ancaman.','#8E2B3C'],['Competitive parity','Banyak pesaing punya capability yang sama.','#6b4a56'],['Temporary competitive advantage','Unggul untuk sementara, lalu pesaing menyusul.','#D4688A'],['Potensi keunggulan belum termanfaatkan','Organisasi belum tertata untuk memakai capability yang valuable, rare, dan sulit ditiru.','#A63C5F'],['Sustainable competitive advantage','Valuable, rare, costly to imitate, dan didukung organisasi.','#3c9d68']];
+const VR_BC=['#E3C3CE','#CFE0F7','#BFE8C8','#EE8BAC','#F7B7C6'];
 let vrA=[1,1,1,1],vrTok=0;
 const vrX=k=>12.5+25*k-9;
 function vrBall(){return `<svg viewBox="0 0 48 48" width="34" height="34" fill="none" stroke="#7A394D" stroke-width="2" stroke-linecap="round"><circle class="bb" cx="24" cy="24" r="19"/>${FACE(24,25)}</svg>`}
@@ -1689,7 +1698,7 @@ function ECVIS(){ecR=0.25;
 const ticks=[0,1,2,3,4,5].map(L=>`<text x="${ecX(L)}" y="146" text-anchor="middle" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">${[100,200,400,800,'1,6rb','3,2rb'][L]}</text><line x1="${ecX(L)}" y1="132" x2="${ecX(L)}" y2="135" stroke="#D9B8C4"/>`).join('');
 const rb=r=>`<button type="button" class="sc-btn ec-rb${r===0.25?' on':''}" data-r="${r}" onclick="ecRate(${r})">${r*100}%</button>`;
 return `<div class="vz">${VZH('Dua pabrik, satu pengalaman <span class="vz-s">gandakan output, lihat biaya per unit turun</span>')}
-<svg class="ec-svg" viewBox="0 0 300 150" role="img" aria-label="Biaya per unit turun mengikuti pengalaman"><line x1="30" y1="132" x2="282" y2="132" stroke="#D9B8C4"/>${ticks}<path d="${ecPath(L=>ecC(L),5)}" fill="none" stroke="#EBCFD8" stroke-width="2"/><path id="ec-gap" d="" fill="#FFD27A" opacity=".45"/><path id="ec-p" d="" fill="none" stroke="#9A5468" stroke-width="2.6" stroke-linecap="round"/><path id="ec-l" d="" fill="none" stroke="#C98A3A" stroke-width="3.2" stroke-linecap="round"/><circle id="ec-dp" r="4.5" fill="#9A5468" stroke="#fff" stroke-width="1.5" cx="30" cy="20"/><circle id="ec-dl" r="5" fill="#C98A3A" stroke="#fff" stroke-width="1.5" cx="30" cy="20"/><text x="32" y="12" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">biaya per unit</text></svg>
+<svg class="ec-svg" viewBox="0 0 300 150" role="img" aria-label="Biaya per unit turun mengikuti pengalaman"><line x1="30" y1="132" x2="282" y2="132" stroke="#D9B8C4"/>${ticks}<path d="${ecPath(L=>ecC(L),5)}" fill="none" stroke="#EBCFD8" stroke-width="2"/><path id="ec-gap" d="" fill="#EE8BAC" opacity=".45"/><path id="ec-p" d="" fill="none" stroke="#9A5468" stroke-width="2.6" stroke-linecap="round"/><path id="ec-l" d="" fill="none" stroke="#D4688A" stroke-width="3.2" stroke-linecap="round"/><circle id="ec-dp" r="4.5" fill="#9A5468" stroke="#fff" stroke-width="1.5" cx="30" cy="20"/><circle id="ec-dl" r="5" fill="#D4688A" stroke="#fff" stroke-width="1.5" cx="30" cy="20"/><text x="32" y="12" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">biaya per unit</text></svg>
 <input type="range" id="ec-d" class="fm-rng" min="0" max="5" step="0.05" value="0" oninput="ecUpd()" aria-label="Berapa kali output berlipat dua">
 <div class="ec-rate"><span>Laju penurunan tiap output berlipat dua:</span>${rb(0.2)}${rb(0.25)}${rb(0.3)}<button type="button" class="sc-btn" onclick="ecDouble()">×2 output</button><span>(<b id="ec-dd">0.0</b> kali lipat dua)</span></div>
 <div class="ec-co"><div class="ec-c lead"><b class="n">Pemimpin pasar</b><span class="p" id="ec-c1">£10.00</span>output kumulatif <b id="ec-u1">100</b> unit<div class="ec-belt" id="ec-b1" style="--dur:2.2s"></div></div><div class="ec-c"><b class="n">Pesaing kecil</b><span class="p" id="ec-c2">£10.00</span>output kumulatif <b id="ec-u2">100</b> unit<div class="ec-belt" id="ec-b2" style="--dur:2.2s"></div></div></div>
@@ -1701,7 +1710,7 @@ const BO_F=['Pertunjukan hewan','Bintang sirkus','Banyak arena (tiga ring)','Hum
 const BO_IND=[8,8,7,7,7,3,1,1];
 const BO_ST=[BO_IND,[0,0,0,7,7,3,1,1],[0,0,0,3,3,3,1,1],[0,0,0,3,3,8,1,1],[0,0,0,3,3,8,9,8.5]];
 const BO_N=[['Mulai','Value curve sirkus tradisional: semua pesaing bersaing di faktor yang sama.'],['Eliminate','Buang faktor yang dianggap wajar oleh industri: pertunjukan hewan, bintang sirkus, dan banyak arena (tiga ring).'],['Reduce','Kurangi jauh di bawah standar industri: humor slapstick dan unsur menegangkan.'],['Raise','Naikkan jauh di atas standar industri: kenyamanan venue (satu tenda yang lebih mewah).'],['Create','Ciptakan yang belum pernah ditawarkan industri: produksi dengan alur cerita dan musik orisinal, serta tarian dari balet.']];
-const BO_G=[1,1,1,2,2,3,4,4],BO_COL=['#C98A3A','#8E2B3C','#E08A6B','#3c9d68','#7A5AC8'];
+const BO_G=[1,1,1,2,2,3,4,4],BO_COL=['#D4688A','#8E2B3C','#E08A6B','#3c9d68','#7A5AC8'];
 let boV=BO_IND.slice(),boStep=0,boRaf=0,boTm=[];
 const boX=i=>26+i*38,boY=v=>140-12.5*v;
 function boDraw(){const pts=boV.map((v,i)=>boX(i).toFixed(1)+','+boY(v).toFixed(1)).join(' ');const c=document.getElementById('bo-cur');if(!c)return;c.setAttribute('points',pts);
@@ -1720,7 +1729,7 @@ const names=['Eliminate','Reduce','Raise','Create'],items=[['Pertunjukan hewan, 
 const grid=names.map((n,j)=>`<div><b style="color:${BO_COL[j+1]}">${n}</b>${items[j][0]}</div>`).join('');
 const sb=BO_N.map((s,k)=>`<button type="button" class="sc-btn bo-sb${k===0?' on':''}" onclick="boGo(${k})">${k?k+' ':''}${s[0]}</button>`).join('');
 return `<div class="vz">${VZH('Melukis value curve Cirque du Soleil <span class="vz-s">terapkan Four Actions satu per satu</span>')}
-<svg class="bo-svg" viewBox="0 0 320 162" role="img" aria-label="Strategy canvas: value curve sirkus tradisional dan Cirque du Soleil"><line x1="14" y1="143" x2="312" y2="143" stroke="#D9B8C4"/><text x="4" y="14" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">nilai tinggi</text><text x="314" y="137" text-anchor="end" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">nilai rendah</text><polyline points="${ind}" fill="none" stroke="#B07A8A" stroke-width="2.4" stroke-dasharray="5 4" stroke-linejoin="round"/><polyline id="bo-cur" points="${ind}" fill="none" stroke="#C98A3A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>${dots}</svg>
+<svg class="bo-svg" viewBox="0 0 320 162" role="img" aria-label="Strategy canvas: value curve sirkus tradisional dan Cirque du Soleil"><line x1="14" y1="143" x2="312" y2="143" stroke="#D9B8C4"/><text x="4" y="14" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">nilai tinggi</text><text x="314" y="137" text-anchor="end" font-size="7" font-family="IBM Plex Mono,monospace" fill="#9A5468">nilai rendah</text><polyline points="${ind}" fill="none" stroke="#B07A8A" stroke-width="2.4" stroke-dasharray="5 4" stroke-linejoin="round"/><polyline id="bo-cur" points="${ind}" fill="none" stroke="#D4688A" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>${dots}</svg>
 <div class="bo-leg">${BO_F.map((f,i)=>`<span><b>${i+1}</b>${f}</span>`).join('')}</div>
 <div class="tc-pre">${sb}<button type="button" class="sc-btn" onclick="boPlay()">▶ Putar urut</button></div>
 <div class="errc">${grid}</div>
@@ -1921,7 +1930,7 @@ C("2. Diversification: memperluas jenis bisnis",P("<b>Diversification (diversifi
 C("3. Synergy: nilai tambah dari gabungan bisnis",P("<b>Synergy (sinergi)</b> terjadi ketika dua bisnis yang dikelola bersama menghasilkan nilai lebih besar daripada jika keduanya berjalan sendiri-sendiri. Sering digambarkan sebagai <b>2 + 2 = 5</b>." )+UL(["Berbagi sumber daya: dua merek memakai gudang atau sistem teknologi yang sama.","Berbagi kemampuan: pengalaman pemasaran satu bisnis membantu bisnis lain.","Menggabungkan aktivitas: pembelian dalam jumlah besar dapat memperkuat daya tawar kepada pemasok."])+P("Sinergi tidak muncul otomatis hanya karena dua perusahaan digabungkan. Manajemen harus menunjukkan sumber nilai tambah yang konkret dan membandingkannya dengan biaya koordinasi, integrasi sistem, serta kemungkinan konflik budaya.")+DEF("Contoh: hotel dan restoran dalam satu perusahaan","Hotel menyediakan restoran bagi tamunya, restoran mendapat pelanggan dari hotel, keduanya bisa berpromosi bersama, dan biaya pemasaran lebih efisien. Kedua bisnis saling mendukung sehingga muncul nilai tambah.")+P("<b>Sumber sinergi lain:</b> pemakaian fasilitas atau sumber daya bersama, penggabungan kegiatan produksi, teknologi atau keahlian yang sama, penghematan biaya lewat <i>economies of scale</i>, dan jaringan distribusi serta pelanggan bersama.")),
 C("4. Cara menilai strategi: diversifikasi dan kriteria SFA",P("Sebelum masuk ke bisnis baru, perusahaan perlu menjawab tiga pertanyaan penting yang dikenal dalam pembahasan strategi korporat Porter:" )+T(["Kriteria","Pertanyaan sederhana","Risiko jika diabaikan"],[["Industry attractiveness","Apakah industri tujuan cukup menarik dan berpeluang menghasilkan keuntungan?","Perusahaan masuk ke industri yang sulit menghasilkan laba."],["Cost of entry","Apakah biaya untuk masuk—misalnya harga akuisisi, investasi, dan biaya membangun kemampuan—masuk akal?","Perusahaan membayar terlalu mahal sehingga potensi keuntungan habis untuk biaya masuk."],["Better-off test","Apakah bisnis baru dan bisnis yang sudah ada akan menjadi lebih kuat karena berada dalam satu grup?","Bisnis hanya bertambah banyak, tetapi tidak ada nilai tambah dari kepemilikan bersama."]])+CALL("Contoh: membeli perusahaan kopi tidak otomatis menguntungkan bagi grup ritel. Akuisisi lebih masuk akal jika akses lokasi, pelanggan, sistem distribusi, atau kemampuan operasional grup benar-benar membuat bisnis kopi lebih bernilai.")+"<h3>Kriteria evaluasi strategi apa pun (Henry)</h3>"+P("Tiga ujian di atas khusus untuk keputusan diversifikasi. Untuk strategi apa pun, Henry menyebut tiga kriteria evaluasi.")+T(["Kriteria","Pertanyaan utama","Penjelasan"],[["Suitability","Apakah strateginya sesuai?","Cocok dengan kondisi pasar, peluang, ancaman, kemampuan, dan tujuan perusahaan?"],["Feasibility","Apakah strateginya bisa dijalankan?","Perusahaan punya dana, teknologi, SDM, dan kemampuan yang dibutuhkan?"],["Acceptability","Apakah strateginya dapat diterima?","Hasil, risiko, dan dampaknya bisa diterima oleh stakeholder?"]])+DEF("Contoh: restoran ingin membeli hotel",UL(["<b>Suitability:</b> apakah bisnis hotel punya peluang dan sesuai dengan arah perusahaan?","<b>Feasibility:</b> apakah perusahaan punya dana dan kemampuan untuk mengelola hotel?","<b>Acceptability:</b> apakah investor dan stakeholder menerima risiko serta biaya ekspansinya?"]))+CALL("Strategi yang terlihat menarik belum tentu bisa dilaksanakan. Ketiga kriteria dipertimbangkan bersama.")),
 C("5. Portfolio management dan BCG Matrix",P("<b>Portfolio management</b> adalah cara menilai kumpulan bisnis dalam satu perusahaan atau grup untuk menentukan bisnis mana yang perlu didanai, dipertahankan, dikembangkan, atau dilepas. Salah satu alat pengantar yang umum adalah <b>BCG Matrix</b>." )+T(["Kategori BCG","Ciri utama","Arah keputusan umum","Label strategi"],[["Star","Pangsa pasar relatif tinggi di pasar yang tumbuh cepat.","Investasi untuk menjaga posisi dan pertumbuhan.","Invest and Grow"],["Cash Cow","Pangsa pasar relatif tinggi di pasar yang tumbuh lambat.","Jaga efisiensi dan gunakan arus kas untuk mendukung bisnis lain.","Maintain and Harvest"],["Question Mark","Pangsa pasar relatif rendah di pasar yang tumbuh cepat.","Pilih secara selektif: tambah investasi jika berpeluang menang atau pertimbangkan keluar.","Invest or Divest"],["Dog","Pangsa pasar relatif rendah di pasar yang tumbuh lambat.","Pertimbangkan mempertahankan untuk alasan strategis, memperbaiki, menjual, atau menutup.","Divest or Minimize"]])+P("BCG menggunakan dua ukuran: <b>pertumbuhan pasar</b> dan <b>pangsa pasar relatif</b>. Matriks ini membantu diskusi, bukan memberi keputusan otomatis. Bisnis yang dikategorikan <i>Dog</i>, misalnya, masih mungkin dipertahankan jika mendukung produk lain atau melayani pelanggan penting." )+CALL("Jangan menyamakan pertumbuhan pasar dengan profitabilitas. Pasar yang tumbuh cepat bisa tetap tidak menarik jika persaingannya ketat, kebutuhan investasinya sangat besar, atau margin labanya rendah.")+"<h3>Cara memakai BCG</h3>"+UL(["Perusahaan tidak menanam dana merata ke semua bisnis.","Cash cows menghasilkan kas, dan kas itu dipakai membiayai stars.","Sebagian dana dipakai untuk question marks yang berpeluang menjadi stars.","Dogs biasanya bukan prioritas investasi.","Tujuannya menjaga keseimbangan portofolio bisnis."])+"<h3>Kelemahan BCG Matrix</h3>"+UL(["Hanya memakai dua faktor: pertumbuhan industri dan pangsa pasar.","Terlalu menekankan pentingnya market share.","Tidak mempertimbangkan seluruh kemampuan internal perusahaan.","Hasil analisis tetap membutuhkan pertimbangan manajemen."])),
-C("6. GE–McKinsey Matrix dan perbedaannya dengan BCG",P("Henry membahas pendekatan lain selain BCG, yaitu <b>General Electric–McKinsey Matrix</b>. Alat ini menilai bisnis lewat dua dimensi: <b>industry attractiveness</b> (seberapa menarik industrinya) dan <b>business strength / competitive position</b> (seberapa kuat posisi perusahaan di industri itu). Tiap dimensi dinilai dari banyak faktor, tidak hanya dua ukuran seperti BCG.")+T(["Industry attractiveness","Business strength"],[["Pertumbuhan pasar","Pangsa pasar"],["Profitabilitas industri","Kualitas produk"],["Jumlah pesaing","Kemampuan teknologi"],["Potensi pasar","Kemampuan manajemen"]])+"<div style='display:grid;grid-template-columns:64px repeat(3,1fr);gap:5px;margin:10px 0 4px'><div></div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Kekuatan bisnis: kuat</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Sedang</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Lemah</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Daya tarik industri: tinggi</div><div style='background:#CDEFD9;color:#1F5C3A;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Invest / Grow</div><div style='background:#CDEFD9;color:#1F5C3A;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Invest / Grow</div><div style='background:#FFF0C7;color:#7A5A12;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Selectivity</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Sedang</div><div style='background:#CDEFD9;color:#1F5C3A;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Invest / Grow</div><div style='background:#FFF0C7;color:#7A5A12;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Selectivity</div><div style='background:#F8D5D5;color:#8E2B3C;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Harvest / Divest</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Rendah</div><div style='background:#FFF0C7;color:#7A5A12;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Selectivity</div><div style='background:#F8D5D5;color:#8E2B3C;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Harvest / Divest</div><div style='background:#F8D5D5;color:#8E2B3C;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Harvest / Divest</div></div><p style='font-size:11.5px;color:#7A394D;margin:2px 0 0'>Pengelompokan sembilan kotak ini mengikuti pola umum matriks GE–McKinsey, sebagai ilustrasi.</p>"+P("<b>Hijau (Invest / Grow):</b> industri menarik dan posisi bisnis kuat, jadi perusahaan berinvestasi dan mengembangkan bisnis. <b>Kuning (Selectivity / Manage for Earnings):</b> daya tarik atau posisi menengah, jadi investasi dilakukan selektif. <b>Merah (Harvest / Divest):</b> industri kurang menarik dan posisi lemah, jadi investasi dikurangi atau bisnis dijual.")+T(["BCG Matrix","GE–McKinsey Matrix"],[["Memakai 2 faktor","Penilaian lebih luas terhadap 2 dimensi"],["4 kategori","9 kotak"],["Fokus pada pertumbuhan industri dan pangsa pasar relatif","Fokus pada daya tarik industri dan kekuatan bisnis"],["Lebih sederhana","Lebih kompleks dan lebih menyeluruh"]])+CALL("<b>Intinya:</b> BCG lebih sederhana, sedangkan GE–McKinsey memberi penilaian lebih luas dalam menentukan prioritas investasi.")),
+C("6. GE–McKinsey Matrix dan perbedaannya dengan BCG",P("Henry membahas pendekatan lain selain BCG, yaitu <b>General Electric–McKinsey Matrix</b>. Alat ini menilai bisnis lewat dua dimensi: <b>industry attractiveness</b> (seberapa menarik industrinya) dan <b>business strength / competitive position</b> (seberapa kuat posisi perusahaan di industri itu). Tiap dimensi dinilai dari banyak faktor, tidak hanya dua ukuran seperti BCG.")+T(["Industry attractiveness","Business strength"],[["Pertumbuhan pasar","Pangsa pasar"],["Profitabilitas industri","Kualitas produk"],["Jumlah pesaing","Kemampuan teknologi"],["Potensi pasar","Kemampuan manajemen"]])+"<div style='display:grid;grid-template-columns:64px repeat(3,1fr);gap:5px;margin:10px 0 4px'><div></div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Kekuatan bisnis: kuat</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Sedang</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Lemah</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Daya tarik industri: tinggi</div><div style='background:#CDEFD9;color:#1F5C3A;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Invest / Grow</div><div style='background:#CDEFD9;color:#1F5C3A;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Invest / Grow</div><div style='background:#F8CEDC;color:#6D1F39;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Selectivity</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Sedang</div><div style='background:#CDEFD9;color:#1F5C3A;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Invest / Grow</div><div style='background:#F8CEDC;color:#6D1F39;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Selectivity</div><div style='background:#F8D5D5;color:#8E2B3C;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Harvest / Divest</div><div style='display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;color:#7A394D;font-weight:600;line-height:1.25;padding:2px'>Rendah</div><div style='background:#F8CEDC;color:#6D1F39;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Selectivity</div><div style='background:#F8D5D5;color:#8E2B3C;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Harvest / Divest</div><div style='background:#F8D5D5;color:#8E2B3C;border-radius:8px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;line-height:1.3'>Harvest / Divest</div></div><p style='font-size:11.5px;color:#7A394D;margin:2px 0 0'>Pengelompokan sembilan kotak ini mengikuti pola umum matriks GE–McKinsey, sebagai ilustrasi.</p>"+P("<b>Hijau (Invest / Grow):</b> industri menarik dan posisi bisnis kuat, jadi perusahaan berinvestasi dan mengembangkan bisnis. <b>Kuning (Selectivity / Manage for Earnings):</b> daya tarik atau posisi menengah, jadi investasi dilakukan selektif. <b>Merah (Harvest / Divest):</b> industri kurang menarik dan posisi lemah, jadi investasi dikurangi atau bisnis dijual.")+T(["BCG Matrix","GE–McKinsey Matrix"],[["Memakai 2 faktor","Penilaian lebih luas terhadap 2 dimensi"],["4 kategori","9 kotak"],["Fokus pada pertumbuhan industri dan pangsa pasar relatif","Fokus pada daya tarik industri dan kekuatan bisnis"],["Lebih sederhana","Lebih kompleks dan lebih menyeluruh"]])+CALL("<b>Intinya:</b> BCG lebih sederhana, sedangkan GE–McKinsey memberi penilaian lebih luas dalam menentukan prioritas investasi.")),
 C("7. Melihat portofolio dari sudut perusahaan induk",P("Henry juga membahas pendekatan <b>corporate parenting</b>: perusahaan induk sebaiknya memilih bisnis yang benar-benar dapat dibantu oleh kemampuan khasnya. Pertanyaannya bukan hanya apakah bisnis itu menarik, tetapi apakah grup ini adalah pemilik yang tepat." )+UL(["Apakah kantor pusat punya pengetahuan, sistem, merek, jaringan, atau kemampuan yang relevan untuk membantu bisnis tersebut?","Apakah manfaat dari bantuan kantor pusat lebih besar daripada biaya birokrasi dan koordinasi?","Apakah bisnis tersebut sesuai dengan kemampuan inti perusahaan induk, atau justru menyita perhatian dari bisnis yang lebih cocok?"])+P("Konsep <b>heartland</b> mengacu pada bisnis yang paling cocok dengan kemampuan perusahaan induk dan paling berpeluang mendapat nilai tambah darinya. Bisnis yang jauh dari kemampuan induk lebih berisiko tidak memperoleh manfaat dari kepemilikan grup.")),
 C("8. Restrukturisasi portofolio",P("<b>Restructuring (restrukturisasi)</b> berarti mengubah susunan bisnis atau cara bisnis dikelola agar kinerja grup menjadi lebih baik. Restrukturisasi bukan selalu berarti memotong biaya; tujuannya adalah memperbaiki kecocokan strategi dan penciptaan nilai." )+T(["Pilihan","Makna","Kapan dapat dipertimbangkan"],[["Investasi / ekspansi","Menambah dana, kapasitas, atau kemampuan pada bisnis tertentu.","Bisnis punya prospek baik dan grup mampu menambah nilainya."],["Turnaround","Memperbaiki bisnis yang kinerjanya menurun.","Masalah masih bisa diperbaiki melalui perubahan operasi, biaya, atau arah pasar."],["Divestasi","Menjual atau melepas unit bisnis.","Bisnis tidak lagi sesuai strategi, tidak menghasilkan nilai tambah, atau lebih bernilai di tangan pemilik lain."],["Penutupan","Menghentikan bisnis.","Prospek pemulihan rendah dan manfaat mempertahankan bisnis tidak menutup biayanya."]])+P("Restrukturisasi harus memperhitungkan dampak terhadap karyawan, pelanggan, pemasok, pemegang saham, dan pemangku kepentingan lain. Keputusan juga perlu melihat biaya keluar, kewajiban kontrak, serta dampak terhadap bisnis yang masih dipertahankan.")+"<h3>Dua istilah lain</h3>"+T(["Bentuk","Makna","Tujuan"],[["Downsizing","Mengurangi ukuran atau skala operasi, misalnya karyawan, fasilitas, atau kapasitas","Menurunkan biaya dan meningkatkan efisiensi."],["Refocusing","Mengarahkan kembali perusahaan ke bisnis inti yang menjadi kekuatan utamanya","Memusatkan investasi pada bisnis utama yang punya keunggulan bersaing."]])+P("Perusahaan biasanya melakukan restrukturisasi karena kinerja menurun, terlalu banyak bisnis tidak berkaitan, pengelolaan tidak efektif, biaya operasi terlalu besar, atau ingin memusatkan sumber daya pada bisnis yang paling menguntungkan.")+DEF("Hubungan diversifikasi dan restrukturisasi","Diversifikasi memperluas bisnis, restrukturisasi menata ulang bisnis. Keduanya dipakai pada kondisi yang berbeda.","Perusahaan berdiversifikasi ke banyak industri. Sebagian bisnis ternyata tidak untung dan tidak menciptakan sinergi. Perusahaan lalu menjual bisnis yang tidak cocok dan kembali fokus ke bisnis inti. Henry membahas bahwa divestasi dan refocusing dipilih ketika diversifikasi tidak memberi nilai yang diharapkan. Contoh divestasi: perusahaan punya bisnis makanan, properti, dan perbankan; properti dan perbankan tidak memberi nilai tambah, jadi dijual agar fokus ke makanan.")),
 C("9. Cara perusahaan tumbuh: bukan hanya diversifikasi",P("Strategi korporat juga memilih cara untuk memperoleh atau membangun bisnis. Pilihannya antara lain membangun kemampuan dari dalam, membeli perusahaan, atau bekerja sama dengan pihak lain." )+T(["Cara","Kelebihan","Hal yang perlu diwaspadai"],[["Internal development","Kemampuan dibangun sendiri dan perubahan bisa dikendalikan bertahap.","Memerlukan waktu dan belum tentu mampu mengejar peluang cepat."],["Merger & acquisition (M&A)","Dapat memberi akses cepat ke pelanggan, aset, teknologi, atau pasar.","Harga akuisisi bisa terlalu mahal; integrasi sistem, proses, dan budaya bisa sulit."],["Joint venture / strategic alliance","Dapat berbagi risiko, sumber daya, dan pengetahuan dengan mitra.","Tujuan yang tidak selaras, kurangnya kepercayaan, dan konflik kendali dapat menghambat hasil."]])+P("M&A, joint venture, dan alliance adalah cara menjalankan strategi, bukan jaminan keberhasilan. Perbandingan lengkap semua cara tumbuh ada di Sesi 5.")),
@@ -2147,7 +2156,7 @@ return `<div class="vz">${VZH('Tiga ujian diversifikasi <span class="vz-s">jawab
 <div class="ans-leg">Tiga ujian dari kerangka Porter seperti tabel di atas. Bola mewakili rencana masuk ke bisnis baru, dan lolos semua ujian tidak menjamin hasilnya sukses.</div></div>`}
 
 /* --- Kartu 5: BCG Matrix --- */
-const BC_C={star:{n:'Star',col:'#8a5a14',f:'#FFD27A',d:'Pangsa pasar relatif tinggi di pasar yang tumbuh cepat.',a:'Investasi untuk menjaga posisi dan pertumbuhan.'},
+const BC_C={star:{n:'Star',col:'#7B2340',f:'#EE8BAC',d:'Pangsa pasar relatif tinggi di pasar yang tumbuh cepat.',a:'Investasi untuk menjaga posisi dan pertumbuhan.'},
 cow:{n:'Cash Cow',col:'#24704a',f:'#BFE8C8',d:'Pangsa pasar relatif tinggi di pasar yang tumbuh lambat.',a:'Jaga efisiensi dan gunakan arus kas untuk mendukung bisnis lain.'},
 qm:{n:'Question Mark',col:'#3a64a8',f:'#CFE0F7',d:'Pangsa pasar relatif rendah di pasar yang tumbuh cepat.',a:'Pilih secara selektif: tambah investasi jika berpeluang menang atau pertimbangkan keluar.'},
 dog:{n:'Dog',col:'#8E2B3C',f:'#E3C3CE',d:'Pangsa pasar relatif rendah di pasar yang tumbuh lambat.',a:'Pertimbangkan mempertahankan untuk alasan strategis, memperbaiki, menjual, atau menutup. Dog masih mungkin dipertahankan jika mendukung produk lain atau melayani pelanggan penting.'}};
@@ -2182,19 +2191,19 @@ ${bub}</svg>
 
 /* --- Kartu 6: heartland --- */
 const HL_Q=['Kantor pusat punya pengetahuan, sistem, merek, atau jaringan yang relevan?','Manfaat bantuan kantor pusat lebih besar daripada biaya birokrasi dan koordinasi?','Bisnis sesuai kemampuan inti induk, dan tidak menyita perhatian dari bisnis yang lebih cocok?'];
-const HL_V=[['Heartland: induk adalah pemilik yang tepat','Kemampuan induk relevan dan manfaat bantuannya jauh lebih besar daripada biaya koordinasi.','#24704a'],['Wilayah perbatasan: manfaat mulai menipis','Kemampuan induk hanya sebagian relevan. Periksa dulu apakah bantuan kantor pusat benar-benar lebih besar daripada biaya birokrasinya.','#8a5a14'],['Jauh dari kemampuan induk: berisiko tanpa nilai tambah','Biaya birokrasi dan koordinasi lebih besar daripada manfaat, dan bisnis ini bisa menyita perhatian dari bisnis yang lebih cocok.','#8E2B3C']];
+const HL_V=[['Heartland: induk adalah pemilik yang tepat','Kemampuan induk relevan dan manfaat bantuannya jauh lebih besar daripada biaya koordinasi.','#24704a'],['Wilayah perbatasan: manfaat mulai menipis','Kemampuan induk hanya sebagian relevan. Periksa dulu apakah bantuan kantor pusat benar-benar lebih besar daripada biaya birokrasinya.','#7B2340'],['Jauh dari kemampuan induk: berisiko tanpa nilai tambah','Biaya birokrasi dan koordinasi lebih besar daripada manfaat, dan bisnis ini bisa menyita perhatian dari bisnis yang lebih cocok.','#8E2B3C']];
 const hlGeo=d=>{const rad=20+d*1.15,a=-28*Math.PI/180;return [320+Math.cos(a)*rad,150+Math.sin(a)*rad]};
 function hlSet(v){const sl=document.getElementById('hl-sl');if(!sl)return;const d=+v;sl.value=d;
  const g=hlGeo(d);document.getElementById('hl-dot').style.transform='translate('+g[0]+'px,'+g[1]+'px)';
  const ben=Math.max(5,95-d*.9),cost=15+d*.55;
  document.getElementById('hl-b1').style.width=ben+'%';document.getElementById('hl-b2').style.width=cost+'%';
  const ok=[d<=69,ben>cost,d<=30];ok.forEach((o,i)=>{const e=document.getElementById('hl-q'+i);e.className=o?'ok':'';e.textContent=o?'✓':'✗'});
- const z=d<=30?0:(d<=69?1:2),vz=HL_V[z];document.getElementById('hl-dc').style.fill=z===0?'#3c9d68':(z===1?'#C98A3A':'#8E2B3C');
+ const z=d<=30?0:(d<=69?1:2),vz=HL_V[z];document.getElementById('hl-dc').style.fill=z===0?'#3c9d68':(z===1?'#D4688A':'#8E2B3C');
  const v2=document.getElementById('hl-v');v2.style.borderLeftColor=vz[2];v2.innerHTML='<b style="color:'+vz[2]+'">'+vz[0]+'</b><p>'+vz[1]+'</p>'}
 function HLVIS(){const g=hlGeo(12);
 return `<div class="vz">${VZH('Seberapa cocok dengan induk? <span class="vz-s">geser bisnis menjauh dari kemampuan kantor pusat</span>')}<svg class="cs-svg" viewBox="0 0 640 300" role="img" aria-label="Tiga lingkaran konsentris: heartland, perbatasan, dan jauh dari kemampuan induk">
 <circle class="hl-r3" cx="320" cy="150" r="145"/><circle class="hl-r2" cx="320" cy="150" r="100"/><circle class="hl-r1" cx="320" cy="150" r="55"/>
-<text class="cs-ax" x="320" y="193" text-anchor="middle" style="fill:#8a5a14;font-weight:700">heartland</text><text class="cs-ax" x="320" y="240" text-anchor="middle" style="fill:#3a64a8">perbatasan</text><text class="cs-ax" x="320" y="286" text-anchor="middle">jauh dari kemampuan induk</text>
+<text class="cs-ax" x="320" y="193" text-anchor="middle" style="fill:#7B2340;font-weight:700">heartland</text><text class="cs-ax" x="320" y="240" text-anchor="middle" style="fill:#3a64a8">perbatasan</text><text class="cs-ax" x="320" y="286" text-anchor="middle">jauh dari kemampuan induk</text>
 <g class="cs-coreg">${csIco('building',30,305,135)}</g>
 <g class="hl-dot" id="hl-dot" style="transform:translate(${g[0]}px,${g[1]}px)"><circle class="hl-pulse" r="14"/><circle id="hl-dc" r="11" style="fill:#3c9d68;transition:fill .3s" stroke="#fff" stroke-width="2"/><text class="cs-nl" y="-19">Bisnis X</text></g></svg>
 <input type="range" class="hl-sl" id="hl-sl" min="0" max="100" value="12" oninput="hlSet(this.value)" aria-label="Seberapa jauh bisnis dari kemampuan induk"><div class="hl-ends"><span>sangat cocok dengan induk</span><span>jauh dari kemampuan induk</span></div>
@@ -2207,7 +2216,7 @@ return `<div class="vz">${VZH('Seberapa cocok dengan induk? <span class="vz-s">g
 
 /* --- Kartu 7: pohon keputusan restrukturisasi --- */
 const RS_Q=['Bisnis punya prospek baik, dan grup mampu menambah nilainya?','Masalahnya masih bisa diperbaiki lewat perubahan operasi, biaya, atau arah pasar?','Bisnis ini bisa lebih bernilai di tangan pemilik lain, atau sudah tidak sesuai strategi grup?'];
-const RS_R=[{n:'Investasi / ekspansi',c:'#3c9d68',d:'Menambah dana, kapasitas, atau kemampuan pada bisnis tertentu.',w:'Bisnis punya prospek baik dan grup mampu menambah nilainya.'},{n:'Turnaround',c:'#C98A3A',d:'Memperbaiki bisnis yang kinerjanya menurun.',w:'Masalah masih bisa diperbaiki melalui perubahan operasi, biaya, atau arah pasar.'},{n:'Divestasi',c:'#3a64a8',d:'Menjual atau melepas unit bisnis.',w:'Bisnis tidak lagi sesuai strategi, tidak menghasilkan nilai tambah, atau lebih bernilai di tangan pemilik lain.'},{n:'Penutupan',c:'#8E2B3C',d:'Menghentikan bisnis.',w:'Prospek pemulihan rendah dan manfaat mempertahankan bisnis tidak menutup biayanya.'}];
+const RS_R=[{n:'Investasi / ekspansi',c:'#3c9d68',d:'Menambah dana, kapasitas, atau kemampuan pada bisnis tertentu.',w:'Bisnis punya prospek baik dan grup mampu menambah nilainya.'},{n:'Turnaround',c:'#D4688A',d:'Memperbaiki bisnis yang kinerjanya menurun.',w:'Masalah masih bisa diperbaiki melalui perubahan operasi, biaya, atau arah pasar.'},{n:'Divestasi',c:'#3a64a8',d:'Menjual atau melepas unit bisnis.',w:'Bisnis tidak lagi sesuai strategi, tidak menghasilkan nilai tambah, atau lebih bernilai di tangan pemilik lain.'},{n:'Penutupan',c:'#8E2B3C',d:'Menghentikan bisnis.',w:'Prospek pemulihan rendah dan manfaat mempertahankan bisnis tidak menutup biayanya.'}];
 let rsA=[];
 function rsRes(){const a=rsA;if(a[0]===1)return 0;if(a.length<2)return -1;if(a[1]===1)return 1;if(a.length<3)return -1;return a[2]===1?2:3}
 function rsHtml(){const res=rsRes(),shown=rsA.length+(res<0?1:0);let h='';
@@ -2255,7 +2264,7 @@ function cpUpd(){const f=document.getElementById('cp-frame');if(!f)return;const 
  const t=corp?'Corporate strategy: keputusan di level grup':'Business strategy: '+CP_U[cpU][0];
  const d=corp?'Bisnis dan industri mana yang dimasuki, mana yang dipertahankan, dan bagaimana kantor pusat membagi sumber daya antarbisnis. Contoh: apakah grup sebaiknya memiliki bisnis makanan, ritel, dan logistik?':'Bagaimana unit ini bersaing di pasarnya: lewat harga murah, kualitas, atau segmen khusus? Ini keputusan satu unit bisnis, bukan keputusan tentang bisnis apa saja yang dimiliki grup.';
  const nv=cpV?'<p><b>Nilai tambah induk:</b> kantor pusat membuat bisnis-bisnisnya lebih baik, sehingga grup punya alasan untuk dimiliki bersama.</p>':'<p><b>Nilai tambah induk:</b> kantor pusat tidak membuat bisnis lebih baik, sehingga struktur grup yang besar belum tentu menguntungkan.</p>';
- const v=document.getElementById('cp-v');v.style.borderLeftColor=corp?'#C98A3A':'#7A394D';v.innerHTML='<b>'+t+'</b><p>'+d+'</p>'+nv}
+ const v=document.getElementById('cp-v');v.style.borderLeftColor=corp?'#D4688A':'#7A394D';v.innerHTML='<b>'+t+'</b><p>'+d+'</p>'+nv}
 function cpMode(m){cpM=m;cpUpd()}
 function cpUnit(i){cpM='biz';cpU=i;cpUpd()}
 function cpVal(v){cpV=v;cpUpd()}
@@ -2270,7 +2279,7 @@ ${lk}${up}
 <g class="cp-hq on" id="cp-hq"><rect x="220" y="34" width="200" height="62" rx="12"/>${csIco('building',38,232,46)}<text class="cs-nl b" x="344" y="70" style="text-anchor:middle">Kantor pusat</text></g>
 ${us}</svg>
 <div class="tc-pre"><button type="button" class="sc-btn on" id="cp-mc" onclick="cpMode('corp')">Corporate strategy</button><button type="button" class="sc-btn" id="cp-mb" onclick="cpMode('biz')">Business strategy</button><span>Kantor pusat memberi nilai tambah?</span><button type="button" class="sc-btn on" id="cp-vy" onclick="cpVal(1)">Ya</button><button type="button" class="sc-btn" id="cp-vn" onclick="cpVal(0)">Tidak</button></div>
-<div class="tc-v" id="cp-v" style="border-left-color:#C98A3A"><b>Corporate strategy: keputusan di level grup</b><p>Bisnis dan industri mana yang dimasuki, mana yang dipertahankan, dan bagaimana kantor pusat membagi sumber daya antarbisnis. Contoh: apakah grup sebaiknya memiliki bisnis makanan, ritel, dan logistik?</p><p><b>Nilai tambah induk:</b> kantor pusat membuat bisnis-bisnisnya lebih baik, sehingga grup punya alasan untuk dimiliki bersama.</p></div>
+<div class="tc-v" id="cp-v" style="border-left-color:#D4688A"><b>Corporate strategy: keputusan di level grup</b><p>Bisnis dan industri mana yang dimasuki, mana yang dipertahankan, dan bagaimana kantor pusat membagi sumber daya antarbisnis. Contoh: apakah grup sebaiknya memiliki bisnis makanan, ritel, dan logistik?</p><p><b>Nilai tambah induk:</b> kantor pusat membuat bisnis-bisnisnya lebih baik, sehingga grup punya alasan untuk dimiliki bersama.</p></div>
 <div class="ans-leg">Garis hijau turun menggambarkan sumber daya yang dibagi kantor pusat, dan garis emas naik menggambarkan nilai tambah yang dirasakan bisnis. Bila kantor pusat tidak memberi nilai tambah, garis berubah putus-putus. Tiga unit bisnis memakai contoh pada tabel di atas.</div></div>`}
 
 
@@ -2281,11 +2290,11 @@ let adOn=[1,1,1,1];
 function adUpd(){const bar=document.getElementById('ad-b');if(!bar)return;const n=adOn.filter(x=>x).length;
  AD.forEach((_,i)=>{document.getElementById('adn'+i).classList.toggle('off',!adOn[i]);document.getElementById('ads'+i).classList.toggle('on',!!adOn[i])});
  let act=0;AD_P.forEach((p,k)=>{const on=adOn[p[0]]&&adOn[p[1]];document.getElementById('adp'+k).classList.toggle('on',!!on);if(on)act++});
- bar.style.width=(act/6*100)+'%';bar.style.background=act>=6?'#6FCF97':(act>=1?'#F0C36A':'#E3C3CE');
+ bar.style.width=(act/6*100)+'%';bar.style.background=act>=6?'#6FCF97':(act>=1?'#DF7B9C':'#E3C3CE');
  let t,d,c;
  if(n===0){t='Belum ada praktik yang dijalankan';d='Nyalakan praktik di peta, atau pilih salah satu contoh di bawah.';c='#6b4a56'}
  else if(n===1){t='Meniru satu praktik saja';d='Tidak ada praktik lain yang saling menguatkan. Keunggulan bukan berasal dari satu praktik, jadi meniru satu praktik tanpa sistem pendukungnya belum tentu menghasilkan efisiensi yang sama.';c='#8E2B3C'}
- else if(n<4){t='Sebagian aktivitas saling mendukung';d='Hubungan saling menguatkan baru terbentuk di antara praktik yang sama-sama dijalankan. Makin banyak yang selaras, makin kuat efisiensinya.';c='#8a5a14'}
+ else if(n<4){t='Sebagian aktivitas saling mendukung';d='Hubungan saling menguatkan baru terbentuk di antara praktik yang sama-sama dijalankan. Makin banyak yang selaras, makin kuat efisiensinya.';c='#7B2340'}
  else{t='Sistem aktivitas utuh';d='Pilihan produk, tata letak toko, pengadaan, dan operasional saling mendukung tujuan efisiensi. Inilah activity fit: keunggulan datang dari kesesuaian berbagai aktivitas.';c='#24704a'}
  const v=document.getElementById('ad-v');v.style.borderLeftColor=c;v.innerHTML='<b style="color:'+c+'">'+t+'</b><p>'+d+'</p>'}
 function adTog(i){adOn[i]=adOn[i]?0:1;adUpd()}
@@ -2351,7 +2360,7 @@ function csInit(){adOn=[1,1,1,1];adUpd();skAll(false);cpM='corp';cpU=0;cpV=1;cpU
 
 /* --- Kartu 1: empat pilar desain organisasi --- */
 const PL=[['Pembagian kerja','Siapa mengerjakan tugas apa?','box'],['Wewenang','Siapa boleh memutuskan dan menyetujui?','shield'],['Koordinasi','Bagaimana bagian pemasaran, keuangan, operasi, dan SDM saling bertukar informasi?','mail'],['Akuntabilitas','Siapa bertanggung jawab atas hasil dan masalah?','flag']];
-function plPick(i){PL.forEach((_,k)=>{const e=document.getElementById('plc'+k);if(e)e.classList.toggle('on',k===i)});const v=document.getElementById('pl-v');if(!v)return;v.style.borderLeftColor='#C98A3A';v.innerHTML='<b>'+PL[i][0]+'</b><p>'+PL[i][1]+'</p>'}
+function plPick(i){PL.forEach((_,k)=>{const e=document.getElementById('plc'+k);if(e)e.classList.toggle('on',k===i)});const v=document.getElementById('pl-v');if(!v)return;v.style.borderLeftColor='#D4688A';v.innerHTML='<b>'+PL[i][0]+'</b><p>'+PL[i][1]+'</p>'}
 function PLVIS(){
 const cols=PL.map((p,i)=>{const x=36+i*150;return `<g class="pl-c" id="plc${i}" style="animation-delay:${.1+i*.1}s" ${csKey('plPick('+i+')')} aria-label="${p[0]}" onclick="plPick(${i})"><rect x="${x}" y="78" width="130" height="126" rx="12"/>${csIco(p[2],40,x+45,92)}<text class="cs-nl" x="${x+65}" y="160">${p[0]}</text><text class="cp-sm" x="${x+65}" y="182">ketuk</text></g>`}).join('');
 return `<div class="vz">${VZH('Empat pilar desain organisasi <span class="vz-s">ketuk pilar untuk melihat pertanyaannya</span>')}<svg class="cs-svg" viewBox="0 0 640 270" role="img" aria-label="Strategi ditopang empat pilar: pembagian kerja, wewenang, koordinasi, dan akuntabilitas"><rect class="pl-roof" x="20" y="14" width="600" height="52" rx="12"/><text class="cs-nl b" x="320" y="46">Strategi yang ingin dijalankan</text>${cols}<rect class="pl-base" x="20" y="214" width="600" height="42" rx="12"/><text class="cs-nl" x="320" y="240">Orang dan proses bekerja untuk menjalankan strategi</text></svg>
@@ -2377,7 +2386,7 @@ const OG2_T=['fn','dv','geo','mx'],OG2_L=['Satu produk, sederhana','Banyak produ
 function og2Det(i){const r=og2R[i];return '<b>'+r[0]+'</b><p><b>Kebutuhan organisasi:</b> '+r[1]+'</p><p><b>Contoh sederhana:</b> '+r[2]+'</p>'}
 function og2Pick(i){document.getElementById('og2-svg').innerHTML=ogSvg(OG2_T[i]);document.getElementById('og2-v').innerHTML=og2Det(i);OG2_L.forEach((_,k)=>document.getElementById('og2b'+k).classList.toggle('on',k===i))}
 function OG2VIS(rows){og2R=rows;
-return `<div class="vz">${VZH('Pilih kondisi perusahaan <span class="vz-s">lihat struktur yang cocok untuk kondisi itu</span>')}<div class="tc-pre">${OG2_L.map((l,i)=>`<button type="button" class="sc-btn${i?'':' on'}" id="og2b${i}" onclick="og2Pick(${i})">${l}</button>`).join('')}</div><div id="og2-svg">${ogSvg('fn')}</div><div class="tc-v" id="og2-v" style="border-left-color:#C98A3A">${og2Det(0)}</div><div class="ans-leg">Tidak ada satu bentuk struktur yang paling baik untuk semua perusahaan. Gambar bagan hanya ilustrasi sederhana dari contoh pada tabel.</div></div>`}
+return `<div class="vz">${VZH('Pilih kondisi perusahaan <span class="vz-s">lihat struktur yang cocok untuk kondisi itu</span>')}<div class="tc-pre">${OG2_L.map((l,i)=>`<button type="button" class="sc-btn${i?'':' on'}" id="og2b${i}" onclick="og2Pick(${i})">${l}</button>`).join('')}</div><div id="og2-svg">${ogSvg('fn')}</div><div class="tc-v" id="og2-v" style="border-left-color:#D4688A">${og2Det(0)}</div><div class="ans-leg">Tidak ada satu bentuk struktur yang paling baik untuk semua perusahaan. Gambar bagan hanya ilustrasi sederhana dari contoh pada tabel.</div></div>`}
 
 /* --- Kartu 3: bentuk-bentuk struktur --- */
 let og3R=[];
@@ -2385,7 +2394,7 @@ const OG3_T=['sm','fn','dv','mx','nw'];
 function og3Det(i){const r=og3R[i];return '<b>'+r[0]+'</b><p><b>Cara kerja:</b> '+r[1]+'</p><div class="og-pro"><b>Kelebihan:</b> '+r[2]+'</div><div class="og-con"><b>Risiko atau kelemahan:</b> '+r[3]+'</div>'}
 function og3Pick(i){document.getElementById('og3-svg').innerHTML=ogSvg(OG3_T[i]);document.getElementById('og3-v').innerHTML=og3Det(i);og3R.forEach((_,k)=>document.getElementById('og3b'+k).classList.toggle('on',k===i))}
 function OG3VIS(rows){og3R=rows;
-return `<div class="vz">${VZH('Lima bentuk struktur <span class="vz-s">ketuk bentuk untuk melihat bagannya</span>')}<div class="tc-pre">${rows.map((r,i)=>`<button type="button" class="sc-btn${i?'':' on'}" id="og3b${i}" onclick="og3Pick(${i})">${r[0]}</button>`).join('')}</div><div id="og3-svg">${ogSvg(OG3_T[0])}</div><div class="tc-v" id="og3-v" style="border-left-color:#C98A3A">${og3Det(0)}</div></div>`}
+return `<div class="vz">${VZH('Lima bentuk struktur <span class="vz-s">ketuk bentuk untuk melihat bagannya</span>')}<div class="tc-pre">${rows.map((r,i)=>`<button type="button" class="sc-btn${i?'':' on'}" id="og3b${i}" onclick="og3Pick(${i})">${r[0]}</button>`).join('')}</div><div id="og3-svg">${ogSvg(OG3_T[0])}</div><div class="tc-v" id="og3-v" style="border-left-color:#D4688A">${og3Det(0)}</div></div>`}
 
 /* --- Kartu 4: sentralisasi dan desentralisasi --- */
 let sdR=[];
@@ -2397,7 +2406,7 @@ function sdSet(v){const sl=document.getElementById('sd-sl');if(!sl)return;v=+v;s
  let t,h,c;
  if(v<=25){t='Sentralisasi kuat';c='#3a64a8';h='<p><b>'+sdR[0][0]+':</b> '+sdR[0][1]+'</p><p><b>Kelebihan:</b> '+sdR[1][1]+'</p><p><b>Kelemahan:</b> '+sdR[2][1]+'</p><p><b>Cocok ketika:</b> '+sdR[3][1]+'</p>'}
  else if(v>=75){t='Desentralisasi kuat';c='#24704a';h='<p><b>'+sdR[0][0]+':</b> '+sdR[0][2]+'</p><p><b>Kelebihan:</b> '+sdR[1][2]+'</p><p><b>Kelemahan:</b> '+sdR[2][2]+'</p><p><b>Cocok ketika:</b> '+sdR[3][2]+'</p>'}
- else{t='Campuran';c='#8a5a14';h='<p>'+SD_MIX+'</p>'}
+ else{t='Campuran';c='#7B2340';h='<p>'+SD_MIX+'</p>'}
  const e=document.getElementById('sd-v');e.style.borderLeftColor=c;e.innerHTML='<b style="color:'+c+'">'+t+'</b>'+h}
 function SDVIS(rows){sdR=rows;
 const br=[0,1,2].map(i=>`<line class="og-l" style="animation:none" x1="320" y1="66" x2="${120+i*200}" y2="196"/>`).join('');
@@ -2413,48 +2422,48 @@ return `<div class="vz">${VZH('Siapa yang memutuskan? <span class="vz-s">geser d
 /* --- Kartu 5: alur staffing --- */
 const SF=[['Perencanaan tenaga kerja','Tentukan jumlah dan jenis keterampilan yang dibutuhkan.','note'],['Rekrutmen dan seleksi','Cari orang yang sesuai dengan pekerjaan dan arah organisasi.','mail'],['Pelatihan dan pengembangan','Bantu karyawan menguasai proses, teknologi, atau tanggung jawab baru.','sprout'],['Penempatan dan evaluasi','Tetapkan peran dan wewenang secara jelas, lalu nilai hasil kerja sesuai tujuan strategi, tanpa mendorong tindakan yang tidak etis.','flag']];
 let sfTok=0;
-function sfPick(i,run){SF.forEach((_,k)=>{const e=document.getElementById('sfs'+k);if(!e)return;e.classList.toggle('on',k===i);e.classList.remove('run');if(run&&k===i){void e.offsetWidth;e.classList.add('run')}});const v=document.getElementById('sf-v');if(!v)return;v.style.borderLeftColor='#C98A3A';v.innerHTML='<b>'+(i+1)+'. '+SF[i][0]+'</b><p>'+SF[i][1]+'</p>'}
+function sfPick(i,run){SF.forEach((_,k)=>{const e=document.getElementById('sfs'+k);if(!e)return;e.classList.toggle('on',k===i);e.classList.remove('run');if(run&&k===i){void e.offsetWidth;e.classList.add('run')}});const v=document.getElementById('sf-v');if(!v)return;v.style.borderLeftColor='#D4688A';v.innerHTML='<b>'+(i+1)+'. '+SF[i][0]+'</b><p>'+SF[i][1]+'</p>'}
 async function sfRun(){const tok=++sfTok;for(let i=0;i<SF.length;i++){sfPick(i,true);await sleepMs(1100);if(tok!==sfTok)return}}
 function SFVIS(){
 const st=SF.map((s,i)=>`<button type="button" class="sf-s${i?'':' on'}" id="sfs${i}" onclick="sfTok++;sfPick(${i},true)"><span class="sf-n">${i+1}</span>${ico(s[2],30)}${s[0]}</button>${i<SF.length-1?'<span class="sf-a">›</span>':''}`).join('');
-return `<div class="vz">${VZH('Alur staffing <span class="vz-s">ketuk langkah, atau putar alurnya</span>')}<div class="sf-row">${st}</div><div class="tc-pre"><button type="button" class="sc-btn on" onclick="sfRun()">▶ Putar alur</button></div><div class="tc-v" id="sf-v" style="border-left-color:#C98A3A"><b>1. ${SF[0][0]}</b><p>${SF[0][1]}</p></div></div>`}
+return `<div class="vz">${VZH('Alur staffing <span class="vz-s">ketuk langkah, atau putar alurnya</span>')}<div class="sf-row">${st}</div><div class="tc-pre"><button type="button" class="sc-btn on" onclick="sfRun()">▶ Putar alur</button></div><div class="tc-v" id="sf-v" style="border-left-color:#D4688A"><b>1. ${SF[0][0]}</b><p>${SF[0][1]}</p></div></div>`}
 
 /* --- Kartu 6: kesenjangan kapabilitas --- */
 let cbR=[],cbS=[1,1,1,1];
-const CB_L=['Belum ada','Perlu ditingkatkan','Sudah kuat'],CB_W=[12,55,100],CB_C=['#E58A7B','#F0C36A','#6FCF97'];
+const CB_L=['Belum ada','Perlu ditingkatkan','Sudah kuat'],CB_W=[12,55,100],CB_C=['#E58A7B','#DF7B9C','#6FCF97'];
 function cbUpd(){if(!document.getElementById('cb-v'))return;let gap=0;
  cbR.forEach((_,i)=>{const s=cbS[i];if(s<2)gap++;[0,1,2].forEach(k=>document.getElementById('cbb'+i+k).classList.toggle('on',k===s));const b=document.getElementById('cbw'+i);b.style.width=CB_W[s]+'%';b.style.background=CB_C[s]});
  const v=document.getElementById('cb-v');
  if(!gap){v.style.borderLeftColor='#24704a';v.innerHTML='<b style="color:#24704a">Kapabilitas sudah memadai</b><p>Semua kapabilitas yang dibutuhkan sudah dimiliki, sehingga strategi lebih siap dijalankan.</p>'}
- else{v.style.borderLeftColor='#8a5a14';v.innerHTML='<b style="color:#8a5a14">'+gap+' dari '+cbR.length+' kapabilitas masih perlu diperkuat</b><p>Manajemen perlu menilai apa yang sudah dimiliki, apa yang masih kurang, dan bagaimana kekurangan itu ditutup.</p>'}}
+ else{v.style.borderLeftColor='#7B2340';v.innerHTML='<b style="color:#7B2340">'+gap+' dari '+cbR.length+' kapabilitas masih perlu diperkuat</b><p>Manajemen perlu menilai apa yang sudah dimiliki, apa yang masih kurang, dan bagaimana kekurangan itu ditutup.</p>'}}
 function cbSet(i,s){cbS[i]=s;cbUpd()}
 function CBVIS(rows){cbR=rows;cbS=rows.map(()=>1);
-const r=rows.map((x,i)=>`<div class="cb-r"><b>${x[0]}</b><small>${x[1]} <i>Penting karena:</i> ${x[2]}</small><div class="cb-seg">${CB_L.map((l,k)=>`<button type="button" data-s="${k}" id="cbb${i}${k}" onclick="cbSet(${i},${k})"${k===1?' class="on"':''}>${l}</button>`).join('')}</div><div class="hl-bar"><i id="cbw${i}" style="width:55%;background:#F0C36A"></i></div></div>`).join('');
-return `<div class="vz">${VZH('Peta kesenjangan kapabilitas <span class="vz-s">nilai kondisi perusahaan pada tiap kapabilitas</span>')}${r}<div class="tc-v" id="cb-v" style="border-left-color:#8a5a14"></div><div class="ans-leg">Penilaian di sini hanya latihan: ubah sesuai kondisi perusahaan yang sedang kamu bayangkan.</div></div>`}
+const r=rows.map((x,i)=>`<div class="cb-r"><b>${x[0]}</b><small>${x[1]} <i>Penting karena:</i> ${x[2]}</small><div class="cb-seg">${CB_L.map((l,k)=>`<button type="button" data-s="${k}" id="cbb${i}${k}" onclick="cbSet(${i},${k})"${k===1?' class="on"':''}>${l}</button>`).join('')}</div><div class="hl-bar"><i id="cbw${i}" style="width:55%;background:#DF7B9C"></i></div></div>`).join('');
+return `<div class="vz">${VZH('Peta kesenjangan kapabilitas <span class="vz-s">nilai kondisi perusahaan pada tiap kapabilitas</span>')}${r}<div class="tc-v" id="cb-v" style="border-left-color:#7B2340"></div><div class="ans-leg">Penilaian di sini hanya latihan: ubah sesuai kondisi perusahaan yang sedang kamu bayangkan.</div></div>`}
 
 /* --- Kartu 7: langkah pelaksanaan strategi --- */
 let exR=[],exD=[];
 function exUpd(){const b=document.getElementById('ex-b');if(!b)return;const n=exD.filter(x=>x).length;
  exR.forEach((_,i)=>document.getElementById('exi'+i).classList.toggle('done',!!exD[i]));
- b.style.width=(n/exR.length*100)+'%';b.style.background=n===exR.length?'#6FCF97':'#F0C36A';
+ b.style.width=(n/exR.length*100)+'%';b.style.background=n===exR.length?'#6FCF97':'#DF7B9C';
  const v=document.getElementById('ex-v');
  if(n===exR.length){v.style.borderLeftColor='#24704a';v.innerHTML='<b style="color:#24704a">Semua pertanyaan sudah terjawab</b><p>Pelaksanaan punya dasar yang jelas. Tetap pantau kemajuan dan perbaiki rencana bila perlu.</p>'}
- else{const nx=exD.findIndex(x=>!x);v.style.borderLeftColor='#8a5a14';v.innerHTML='<b style="color:#8a5a14">'+n+' dari '+exR.length+' langkah siap</b><p>Strategi yang dirumuskan dengan baik tetap bisa gagal jika pelaksanaannya buruk. Langkah berikutnya: <b>'+exR[nx][0]+'</b>.</p>'}}
+ else{const nx=exD.findIndex(x=>!x);v.style.borderLeftColor='#7B2340';v.innerHTML='<b style="color:#7B2340">'+n+' dari '+exR.length+' langkah siap</b><p>Strategi yang dirumuskan dengan baik tetap bisa gagal jika pelaksanaannya buruk. Langkah berikutnya: <b>'+exR[nx][0]+'</b>.</p>'}}
 function exTog(i){exD[i]=exD[i]?0:1;exUpd()}
 function EXVIS(rows){exR=rows;exD=rows.map(()=>0);
 const s=rows.map((r,i)=>`<button type="button" class="ex-i" id="exi${i}" onclick="exTog(${i})"><span class="ex-c">✓</span><span class="ex-t"><b>${i+1}. ${r[0]}</b><span>${r[1]}</span></span></button>`).join('');
-return `<div class="vz">${VZH('Daftar periksa pelaksanaan <span class="vz-s">centang tiap langkah yang pertanyaannya sudah terjawab</span>')}${s}<div class="hl-m" style="grid-template-columns:90px 1fr"><span>Kesiapan</span><div class="hl-bar"><i id="ex-b" style="width:0%;background:#F0C36A"></i></div></div><div class="tc-v" id="ex-v" style="border-left-color:#8a5a14"></div></div>`}
+return `<div class="vz">${VZH('Daftar periksa pelaksanaan <span class="vz-s">centang tiap langkah yang pertanyaannya sudah terjawab</span>')}${s}<div class="hl-m" style="grid-template-columns:90px 1fr"><span>Kesiapan</span><div class="hl-bar"><i id="ex-b" style="width:0%;background:#DF7B9C"></i></div></div><div class="tc-v" id="ex-v" style="border-left-color:#7B2340"></div></div>`}
 
 /* --- Kartu 8: kasus kanal penjualan daring --- */
 const OL=[['Struktur','Tentukan siapa yang bertanggung jawab atas kanal digital dan bagaimana timnya berkoordinasi dengan toko fisik.','building',320,43],['Wewenang','Pusat menetapkan standar keamanan, data pelanggan, dan kebijakan pengembalian; cabang dapat mengatur pelaksanaan lokal sesuai batas yang ditentukan.','shield',427,121],['Staffing','Siapkan kemampuan digital, analisis data, pemrosesan pesanan, dan layanan pelanggan.','sprout',386,247],['Kapabilitas','Integrasikan stok toko, gudang, pembayaran, pengiriman, dan data pelanggan.','truck',254,247],['Pelaksanaan','Tetapkan pemilik tugas, sumber daya, jadwal, komunikasi, dan cara memantau kendala.','flag',213,121]];
 let olOn=[0,0,0,0,0];
 function olUpd(i){const b=document.getElementById('ol-b');if(!b)return;const n=olOn.filter(x=>x).length;
  OL.forEach((_,k)=>{document.getElementById('oln'+k).classList.toggle('off',!olOn[k]);document.getElementById('ols'+k).classList.toggle('on',!!olOn[k])});
- b.style.width=(n/5*100)+'%';b.style.background=n===5?'#6FCF97':(n>0?'#F0C36A':'#E3C3CE');
+ b.style.width=(n/5*100)+'%';b.style.background=n===5?'#6FCF97':(n>0?'#DF7B9C':'#E3C3CE');
  const v=document.getElementById('ol-v');let t,d,c;
  if(n===5){t='Siap dijalankan';d='Struktur, wewenang, orang, kapabilitas, dan pelaksanaan sudah disiapkan bersama teknologinya.';c='#24704a'}
  else if(n===0){t='Baru teknologinya yang tersedia';d='Strategi digital tidak akan berhasil hanya karena teknologinya tersedia. Struktur, orang, kapabilitas, dan koordinasi harus ikut disiapkan.';c='#8E2B3C'}
- else{t=n+' dari 5 elemen sudah disiapkan';d='Elemen yang belum disiapkan menjadi titik lemah pelaksanaan strategi digital.';c='#8a5a14'}
+ else{t=n+' dari 5 elemen sudah disiapkan';d='Elemen yang belum disiapkan menjadi titik lemah pelaksanaan strategi digital.';c='#7B2340'}
  let extra='';if(i>=0){extra='<p><b>'+OL[i][0]+':</b> '+OL[i][1]+'</p>'}
  v.style.borderLeftColor=c;v.innerHTML='<b style="color:'+c+'">'+t+'</b><p>'+d+'</p>'+extra}
 function olTog(i){olOn[i]=olOn[i]?0:1;olUpd(i)}
@@ -2501,14 +2510,32 @@ function foldCards(){
  });
 }
 /* Visual interaktif: terlipat secara default; ukuran tetap terhitung supaya animasi tidak rusak */
+function splitVisuals(){
+ document.querySelectorAll('#main .vz').forEach(v=>{
+  if(v.dataset.split)return;
+  const hs=[...v.children].filter(e=>e.classList.contains('vz-h'));
+  if(hs.length<2)return;
+  v.dataset.split='1';
+  const kids=[...v.children], parent=v.parentNode, secs=[]; let cur=null;
+  kids.forEach(k=>{
+   if(k.classList.contains('vz-h')||!cur){cur=document.createElement('div');cur.className='vz';cur.dataset.split='1';secs.push(cur)}
+   cur.appendChild(k);
+  });
+  secs.forEach(s=>parent.insertBefore(s,v)); v.remove();
+ });
+}
 function foldVisuals(){
+ splitVisuals();
  document.querySelectorAll('#main .vz').forEach(v=>{
   if(v.dataset.fold)return;
   const h=v.querySelector(':scope > .vz-h'); if(!h)return;
   const card=v.closest('.card');
   if(card&&[...card.children].filter(x=>x.tagName!=='H2'&&x!==v).length===0)return; /* visual satu-satunya isi card: biarkan terbuka */
   v.dataset.fold='1'; v.classList.add('vz-fold','folded');
-  const tag=document.createElement('span'); tag.className='fold-tag'; tag.textContent='Visual interaktif'; h.insertBefore(tag,h.firstChild);
+  const ttl=document.createElement('span'); ttl.className='fold-title';
+  [...h.childNodes].forEach(n=>{if(n.nodeType===3||(n.nodeType===1&&!n.classList.contains('vz-s')))ttl.appendChild(n)});
+  h.insertBefore(ttl,h.firstChild);
+  const tag=document.createElement('span'); tag.className='fold-tag'; tag.textContent='Visual interaktif'; ttl.after(tag);
   const hint=document.createElement('span'); hint.className='fold-hint'; hint.textContent='Ketuk untuk membuka'; h.appendChild(hint);
   h.setAttribute('role','button'); h.setAttribute('aria-expanded','false'); h.tabIndex=0;
   const tog=()=>{const f=v.classList.toggle('folded');h.setAttribute('aria-expanded',f?'false':'true');hint.textContent=f?'Ketuk untuk membuka':'Ketuk untuk menutup'};
