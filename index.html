@@ -905,6 +905,11 @@ details.cx>.cx-b>*:first-child{margin-top:0}details.cx>.cx-b>*:last-child{margin
 .def .dt{font-size:14.5px}
 .cmp-q{font-size:13.5px;line-height:1.5}
 .cmp-h b{font-size:15px}
+.cmp{gap:8px;margin:10px 0}
+.cmp-c{padding:10px 12px}
+.cmp-l{margin:8px 0 3px}
+.cmp-q{padding:1px 0 1px 10px}
+.cmp-vs{width:30px;height:30px;font-size:11px;line-height:30px}
 .pq-step .bd>b:first-child,.qcard .qtext,.pq-final{font-size:13.5px}
 .pq-t{font-size:17px}
 /* Card terlipat berurutan: disatukan jadi satu card berisi baris topik */
@@ -2351,7 +2356,7 @@ return `<div class="vz">${VZH('Uji ingatanmu <span class="vz-s">jawab dulu dalam
 
 /* --- Kartu 1: pengganti tabel, dua kartu perbandingan --- */
 function CMPCARDS(){
-return `<div class="cmp"><div class="cmp-c a"><div class="cmp-h">${ico('building',40)}<span><b>Corporate strategy</b><small>level grup</small></span></div><div class="cmp-l">Contoh keputusan</div><div class="cmp-q">Apakah grup perusahaan sebaiknya memiliki bisnis makanan, ritel, dan logistik?</div></div><div class="cmp-vs">vs</div><div class="cmp-c a"><div class="cmp-h">${ico('shop',40)}<span><b>Business strategy</b><small>level satu unit bisnis</small></span></div><div class="cmp-l">Contoh keputusan</div><div class="cmp-q">Bagaimana bisnis makanan bersaing: lewat harga murah, kualitas, atau segmen khusus?</div></div></div>`}
+return `<div class="cmp"><div class="cmp-c a"><div class="cmp-h"><span><b>Corporate strategy</b><small>level grup</small></span></div><div class="cmp-l">Contoh keputusan</div><div class="cmp-q">Apakah grup perusahaan sebaiknya memiliki bisnis makanan, ritel, dan logistik?</div></div><div class="cmp-vs">vs</div><div class="cmp-c a"><div class="cmp-h"><span><b>Business strategy</b><small>level satu unit bisnis</small></span></div><div class="cmp-l">Contoh keputusan</div><div class="cmp-q">Bagaimana bisnis makanan bersaing: lewat harga murah, kualitas, atau segmen khusus?</div></div></div>`}
 
 
 /* --- Ganti tabel Sesi 8 dengan kartu, teks diambil dari tabel aslinya --- */
